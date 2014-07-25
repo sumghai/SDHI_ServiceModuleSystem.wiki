@@ -1,0 +1,79 @@
+# Before you begin
+
+Ensure that you have installed all required dependencies, and updated them to the latest version(s).
+
+# Step-by-step instructions
+
+**1) Place a _Mk 1-2 Command Pod_ (from the _Pods_ tab) into the assembly area**
+
+[screenshot goes here]
+
+***
+
+**2) Right-click on the _Mk 1-2 Command Pod_ and click _Install Umbilical Port_**
+
+The umbilical port is a static model with no actual functionality, but provide a visually-plausible justification for the flow of resources between the pod and the Service Module. This port can be toggled off if you are building a vessel that does not use the Service Module system.
+
+[screenshot goes here]
+
+***
+
+**3) Add the _SDHI 2.5m Heat Shield_ (from the _Structural_ tab) to the bottom of the pod**
+
+You may also wish to make sure that the auto-triggering inflation collar is enabled, by right-clicking on the heat shield and checking to see if the _Auto Deploy_ option is _Enabled_.
+
+[screenshot goes here]
+
+***
+
+**4) Add either the _Clamp-O-Tron Docking Port - Parachute version_ or the _IACBM 1.25m - Parachute version_ (from the _Utility_ tab) to the bottom of the pod**
+
+Your choice of docking port depends on what sort of vessels you plan to dock with - the Clamp-O-Tron version is compatible with the classic Clamp-O-Tron docking port from the stock KSP game, while the IACBM used for FusTek Station Parts.
+
+For the purposes of this guide, we're using the Clamp-O-Tron version. Make sure its staging icon (the parachute symbol) is in Stage 0.
+
+[screenshot goes here]
+
+***
+
+**5) Add the _SDHI 2.5m Service Module_ (from the _Propulsion_ tab) to the bottom of the stack**
+
+Make sure that its staging icon (the horizontal decoupler symbol) is in Stage 1. This is mainly for visual clarity during assembly, as we will see shortly.
+
+[screenshot goes here]
+
+***
+
+**6) Add the _LV-909 Liquid Fuel Engine (Fairingless)_ (from the _Propulsion_ tab) to the bottom of the stack**
+
+This is a special version of the stock LV-909 engine that does not come with automatic fairings, since we will be encapsulating the Service Module within its own fairing system.
+
+Make sure that its staging icon (the liquid rocket engine symbol) is in Stage 2.
+
+[screenshot goes here]
+
+***
+
+**7) Add the _SDHI 2.5m Service Module Adapter_ (from the _Aero_ tab) to the bottom of the stack**
+
+Make sure that its staging icon (the horizontal decoupler symbol) is in Stage 2, along with the LV-909 engine. You don't want to confuse it with the Service Module's built-in decoupler.
+
+[screenshot goes here]
+
+***
+
+**8) Add solar panels, RCS thrusters, antennae etc. to the recessed ribbed surface of the Service Module**
+
+The fairing panels we will add in later steps will protect these from aerodynamic stresses during launch.
+
+Here we're using a mix of stock and third-party add-on parts; feel free to choose accessories that best fit your specific mission requirements.
+
+[screenshot goes here]
+
+***
+
+**9) In Action Group editing mode, assign all your solar panels, antennae and any other items you want to deploy in orbit to Custom02**
+
+# Tips
+* Avionics Ring usage...
+* Flag decal on BPC
