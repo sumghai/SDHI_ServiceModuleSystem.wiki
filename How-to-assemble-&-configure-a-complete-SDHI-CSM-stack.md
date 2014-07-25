@@ -72,7 +72,36 @@ Here we're using a mix of stock and third-party add-on parts; feel free to choos
 
 ***
 
-**9) In Action Group editing mode, assign all your solar panels, antennae and any other items you want to deploy in orbit to Custom02**
+**9) In Action Group editing mode, assign all your solar panels, antennae and any other items you want to deploy in orbit to _Custom02_**
+
+When the Alpha2 key (2 in Windows) is pressed in-flight, this will automatically deploy all of your accessories simultaneously, instead of having to extend/retract them one-by-one.
+
+[screenshot goes here]
+
+***
+
+**10) In Action Group editing mode, assign the Service Module's _Decouple_ action to _Custom03_**
+
+When the Alpha3 key (3 in Windows) is pressed in-flight, this will decouple the command pod from the Service Module. This should be reserved for normal / end-of-mission decoupling, as we will be handling abort scenarios separately.
+
+[screenshot goes here]
+
+***
+
+**11) In Action Group editing mode, assign the parachute-equipped docking port's _Deploy chute_ action to _Custom04_**
+
+When the Alpha4 key (4 in Windows) is pressed in-flight, this will initiate the drogue-mains parachute deployment sequence.
+
+[screenshot goes here]
+
+***
+
+**12) --next step--
+
+[screenshot goes here]
+
+# Action Groups Summary
+* List entries here...
 
 # Tips
 * Firespitter Craft Info parts...
