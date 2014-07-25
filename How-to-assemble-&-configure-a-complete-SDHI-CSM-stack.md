@@ -75,5 +75,6 @@ Here we're using a mix of stock and third-party add-on parts; feel free to choos
 **9) In Action Group editing mode, assign all your solar panels, antennae and any other items you want to deploy in orbit to Custom02**
 
 # Tips
+* Firespitter Craft Info parts...
 * Avionics Ring usage...
 * Flag decal on BPC
