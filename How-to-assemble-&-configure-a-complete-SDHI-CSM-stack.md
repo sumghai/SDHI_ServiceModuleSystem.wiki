@@ -96,9 +96,37 @@ When the Alpha4 key (4 in Windows) is pressed in-flight, this will initiate the 
 
 ***
 
-**12) --next step--
+**12) Add the _SDHI 2.5m Service Module Fairings_ (from the _Aerodynamic_ tab) to the floating "helper" attach nodes on the adapter**
+
+Make sure that their staging icons (the vertical decoupler symbols) are in Stage 3, as the fairings need to be jettisoned before the CSM stack separates from the rest of your lifter rocket.
+
+TIP: To place the fairings on both sides simultaneously, set your _Symmetry Mode_ to 2x and enable _Angle Snap_.
 
 [[images/tutorial_step12.png]]
+
+***
+
+**13) Add the _SDHI Mk1-2 Pod Boost Protective Cover_ (from the _Aerodynamic_ tab) to the stack node on top of the docking port**
+
+The slot cutout in the BPC should be aligned with the umbilical on the Service Module.
+
+Make sure that its staging icon (the horizontal decoupler symbol) is in Stage 4, as during normal flight, the BPC needs to be jettisoned before the side fairings.
+
+[[images/tutorial_step13.png]]
+
+***
+
+**14) Add your choice of Launch Escape System (LES) or Escape Tower**
+
+Here we're using the KSPX Escape Tower, but you may use any other similar abort systems from third-party add-ons (or even build your own from stock parts).
+
+In all cases, make sure that their associated staging icons (such as the solid booster rocket symbols) are in Stage 4, as during normal flight, the abort system will be jettisoned along with the BPC.
+
+[[images/tutorial_step14.png]]
+
+***
+
+more to come...
 
 ### Action Groups Summary
 * List entries here...
