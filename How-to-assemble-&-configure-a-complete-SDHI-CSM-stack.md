@@ -173,4 +173,5 @@ TIP: Have your second stage main engine in the same stage as the Boost Protectiv
 ### Tips
 * If you have access to the Info Popup feature from the Firespitter plugin (e.g. Firespitter's _**FS3I Info popup**_, B9 Aerospace's _**Info Drive**_), you can add such a part to your vessel and use it to document the aforementioned Action Group settings, as an in-flight manual of sorts.
 * If you wish to use the SDHI Heat Shield but do not need a fully-fledged Service Module, or are building your own propulsion trunk out of stock parts, you can use the **_SDHI 2.5m Avionics Ring_** (from the _Structural_ tab) instead.
+* If you are using a launch clamp as a crew access walkway (e.g. _**FASA Launch Tower**_) connected to the Boost Protective Cover on the Command Pod, assign the clamp to the Abort action group, so that in case of an pad abort, the pod can fly clear of the launch pad.
 * The flag icon on the Boost Protective Cover can be toggled on or off via the **_ToggleFlag_** option in the right-click context menu.
