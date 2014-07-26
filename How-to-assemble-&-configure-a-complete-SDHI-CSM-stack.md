@@ -2,7 +2,7 @@ The following guide demonstrates how to assemble and configure a complete Comman
 
 ### Before you begin
 
-Ensure that you have installed the latest version(s) of [all the required dependencies](https://github.com/sumghai/SDHI_ServiceModuleSystem/wiki/Dependencies-&-Supported-Third-Party-Addons).
+Ensure that you have installed the latest version(s) of [[all the required dependencies|Dependencies-&-Supported-Third-Party-Addons]].
 
 ### Step-by-step instructions
 
