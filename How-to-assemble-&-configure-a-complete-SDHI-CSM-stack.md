@@ -14,7 +14,7 @@ Ensure that you have installed all required dependencies, and updated them to th
 
 The umbilical port is a static model with no actual functionality, but provide a visually-plausible justification for the flow of resources between the pod and the Service Module. This port can be toggled off if you are building a vessel that does not use the Service Module system.
 
-[screenshot goes here]
+[[images/tutorial_step2.png]]
 
 ***
 
@@ -22,7 +22,7 @@ The umbilical port is a static model with no actual functionality, but provide a
 
 You may also wish to make sure that the auto-triggering inflation collar is enabled, by right-clicking on the heat shield and checking to see if the _Auto Deploy_ option is _Enabled_.
 
-[screenshot goes here]
+[[images/tutorial_step3.png]]
 
 ***
 
@@ -32,7 +32,7 @@ Your choice of docking port depends on what sort of vessels you plan to dock wit
 
 For the purposes of this guide, we're using the Clamp-O-Tron version. Make sure its staging icon (the parachute symbol) is in Stage 0.
 
-[screenshot goes here]
+[[images/tutorial_step4.png]]
 
 ***
 
@@ -40,7 +40,7 @@ For the purposes of this guide, we're using the Clamp-O-Tron version. Make sure 
 
 Make sure that its staging icon (the horizontal decoupler symbol) is in Stage 1. This is mainly for visual clarity during assembly, as we will see shortly.
 
-[screenshot goes here]
+[[images/tutorial_step5.png]]
 
 ***
 
@@ -50,7 +50,7 @@ This is a special version of the stock LV-909 engine that does not come with aut
 
 Make sure that its staging icon (the liquid rocket engine symbol) is in Stage 2.
 
-[screenshot goes here]
+[[images/tutorial_step6.png]]
 
 ***
 
