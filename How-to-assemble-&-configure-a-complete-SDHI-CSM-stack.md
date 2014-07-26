@@ -84,6 +84,8 @@ When the Alpha2 key (2 in Windows) is pressed in-flight, this will automatically
 
 When the Alpha3 key (3 in Windows) is pressed in-flight, this will decouple the command pod from the Service Module. This should be reserved for normal / end-of-mission decoupling, as we will be handling abort scenarios separately.
 
+This decoupler was deliberately designed not to be staged, to prevent accidentally leaving a command pod in orbit without a means to retro-burn.
+
 [[images/tutorial_step10.png]]
 
 ***
@@ -169,6 +171,6 @@ TIP: Have your second stage main engine in the same stage as the Boost Protectiv
 * **Abort**: Activate Escape Tower, Command Pod / Service Module decoupling (emergency)
 
 ### Tips
-* Firespitter Craft Info parts...
-* Avionics Ring usage...
-* Flag decal on BPC
+* If you have access to the Info Popup feature from the Firespitter plugin (e.g. Firespitter's _**FS3I Info popup**_, B9 Aerospace's _**Info Drive**_), you can add such a part to your vessel and use it to document the aforementioned Action Group settings, as an in-flight manual of sorts.
+* If you wish to use the SDHI Heat Shield but do not need a fully-fledged Service Module, or are building your own propulsion trunk out of stock parts, you can use the **_SDHI 2.5m Avionics Ring_** (from the _Structural_ tab) instead.
+* The flag icon on the Boost Protective Cover can be toggled on or off via the **_ToggleFlag_** option in the right-click context menu.
