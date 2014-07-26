@@ -10,6 +10,9 @@ Required for the Service Module and Avionics Ring umbilicals that animate when t
 * **Firespitter plugin (Snjo)** - _[Info](http://snjo.github.io/) / [Download](https://github.com/snjo/Firespitter/releases/)_<br>
 Required for IACBM docking port guidance fin and Pod Boost Protective Cover crew hatch animations
 
+* **ModuleManager plugin (sarbian)** - _[Info & Download](http://forum.kerbalspaceprogram.com/threads/55219-Module-Manager-2-2-0-%28July-18%29)_<br>
+Required for applying patches that modify stock parts to make them work with the Service Module pack
+
 * **RealChute plugin (stupid_chris)** - _[Info & Download](http://forum.kerbalspaceprogram.com/threads/57988-0-24-x-RealChute-Parachute-Systems-Fixed-Seriously-v1-2-2-2-22-07-142)_<br>
 Required for the docking ports to properly deploy the sequenced drogue-mains parachute system
 
