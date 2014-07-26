@@ -25,7 +25,7 @@ These add-ons are highly recommended but otherwise optional - if they are instal
 If installed, the SDHI Heat Shield will protect the Mk1-2 Pod from the heat and stresses of atmospheric reentry; most other Service Module components will also consistently be burned up when deorbited
 
 * **Ferram Aerospace Research plugin (ferram4)** - _[Info](http://forum.kerbalspaceprogram.com/threads/20451-0-24-2-Ferram-Aerospace-Research-v0-14-1-1-7-25-14) / [Download](https://github.com/ferram4/Ferram-Aerospace-Research/releases/)_<br>
-If installed, the Boost Protective Cover and Service Module Fairings will properly shield other components from aerodynamic stresses experienced during launch<br>
+If installed, the Boost Protective Cover and Service Module Fairings will properly shield other components from aerodynamic stresses experienced during launch, reducing drag and making your rockets more efficient at getting into orbit<br>
 (**NOTE: When first installing FAR and/or SDHI, you *must* delete _CustomFARPartClassification.cfg_ from your _GameData\FerramAerospaceResearch\_ folder in order for FAR to properly rebuild its part classification definitions to include the SDHI parts**)
 
 
