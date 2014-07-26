@@ -6,7 +6,7 @@ Ensure that you have installed all required dependencies, and updated them to th
 
 **1) Place a _Mk 1-2 Command Pod_ (from the _Pods_ tab) into the assembly area**
 
-[screenshot goes here]
+[[images/tutorial_step1.png]]
 
 ***
 
