@@ -1,3 +1,5 @@
+The following guide demonstrates how to assemble and configure a complete Command-Service Module (CSM) stack using the parts included in the SDHI Service Module Systems pack.
+
 ### Before you begin
 
 Ensure that you have installed the latest version of all required dependencies.
