@@ -21,8 +21,15 @@ Required for the docking ports to properly deploy the sequenced drogue-mains par
 
 These add-ons are highly recommended but otherwise optional - if they are installed along with this parts pack, certain additional features may become available.
 
-* Deadly Reentry Continued plugin (NathanKell)
-* Ferram Aerospace Research plugin (ferram4)
+* **Deadly Reentry Continued plugin (NathanKell)** - _[Info](http://forum.kerbalspaceprogram.com/threads/54954-0-23-5-Deadly-Reentry-Continued-v4-7-5-5-14) / [Download](https://github.com/NathanKell/DeadlyReentry/releases)_<br>
+If installed, the SDHI Heat Shield will protect the Mk1-2 Pod from the heat and stresses of atmospheric reentry; most other Service Module components will also consistently be burned up when deorbited
+
+* **Ferram Aerospace Research plugin (ferram4)** - _[Info](http://forum.kerbalspaceprogram.com/threads/20451-0-24-2-Ferram-Aerospace-Research-v0-14-1-1-7-25-14) / [Download](https://github.com/ferram4/Ferram-Aerospace-Research/releases/)_<br>
+If installed, the Boost Protective Cover and Service Module Fairings will properly shield other components from aerodynamic stresses experienced during launch<br>
+(**NOTE: When first installing FAR and/or SDHI, you *must* delete _CustomFARPartClassification.cfg_ from your _GameData\FerramAerospaceResearch\_ folder in order for FAR to properly rebuild its part classification definitions to include the SDHI parts**)
+
+
+
 * HotRockets! plugin (Nazari1382)
 * Klockheed Martian Special Parts plugin (dtobi)
 * Ship Manifest plugin (Papa_Joe) and Connected Living Spaces API plugin (codepoet)
