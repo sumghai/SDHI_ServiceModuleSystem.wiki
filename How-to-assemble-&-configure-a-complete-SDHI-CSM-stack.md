@@ -54,11 +54,11 @@ Make sure that its staging icon (the liquid rocket engine symbol) is in Stage 2.
 
 ***
 
-**7) Add the _SDHI 2.5m Service Module Adapter_ (from the _Aero_ tab) to the bottom of the stack**
+**7) Add the _SDHI 2.5m Service Module Adapter_ (from the _Aerodynamic_ tab) to the bottom of the stack**
 
 Make sure that its staging icon (the horizontal decoupler symbol) is in Stage 2, along with the LV-909 engine. You don't want to confuse it with the Service Module's built-in decoupler.
 
-[screenshot goes here]
+[[images/tutorial_step7.png]]
 
 ***
 
@@ -68,7 +68,7 @@ The fairing panels we will add in later steps will protect these from aerodynami
 
 Here we're using a mix of stock and third-party add-on parts; feel free to choose accessories that best fit your specific mission requirements.
 
-[screenshot goes here]
+[[images/tutorial_step8.png]]
 
 ***
 
@@ -76,7 +76,7 @@ Here we're using a mix of stock and third-party add-on parts; feel free to choos
 
 When the Alpha2 key (2 in Windows) is pressed in-flight, this will automatically deploy all of your accessories simultaneously, instead of having to extend/retract them one-by-one.
 
-[screenshot goes here]
+[[images/tutorial_step9.png]]
 
 ***
 
@@ -84,7 +84,7 @@ When the Alpha2 key (2 in Windows) is pressed in-flight, this will automatically
 
 When the Alpha3 key (3 in Windows) is pressed in-flight, this will decouple the command pod from the Service Module. This should be reserved for normal / end-of-mission decoupling, as we will be handling abort scenarios separately.
 
-[screenshot goes here]
+[[images/tutorial_step10.png]]
 
 ***
 
@@ -92,13 +92,13 @@ When the Alpha3 key (3 in Windows) is pressed in-flight, this will decouple the 
 
 When the Alpha4 key (4 in Windows) is pressed in-flight, this will initiate the drogue-mains parachute deployment sequence.
 
-[screenshot goes here]
+[[images/tutorial_step11.png]]
 
 ***
 
 **12) --next step--
 
-[screenshot goes here]
+[[images/tutorial_step12.png]]
 
 ### Action Groups Summary
 * List entries here...
