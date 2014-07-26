@@ -13,9 +13,9 @@ The information provided here includes a [[how-to guide|How-to-assemble-&-config
   * [Ongoing Development thread](http://forum.kerbalspaceprogram.com/threads/48357-WIP-Sum-Dum-Heavy-Industries-Service-Module-System-%28Stockalike%29)
 
 * **GitHub**
-  * Official project repo (sneak preview of upcoming updates)
-  * Wiki
-  * Issue Tracker
+  * [Official project repo (sneak preview of upcoming updates)](https://github.com/sumghai/SDHI_ServiceModuleSystem)
+  * [Wiki](https://github.com/sumghai/SDHI_ServiceModuleSystem/wiki)
+  * [Issue Tracker](https://github.com/sumghai/SDHI_ServiceModuleSystem/issues)
 
 * **Download Locations**
   * GitHub releases
