@@ -162,7 +162,11 @@ TIP: Have your second stage main engine in the same stage as the Boost Protectiv
 [[images/tutorial_step18.png]]
 
 ### Action Groups Summary
-* List entries here...
+* **Custom02**: Side fairing jettison, deploy solar panels / antennae
+* **Custom03**: Command Pod / Service Module decoupling (normal, end-of-mission)
+* **Custom04**: Deploy / arm drogue-mains parachutes
+* **Custom10**: Boost Protective Cover jettison (post-abort)
+* **Abort**: Activate Escape Tower, Command Pod / Service Module decoupling (emergency)
 
 ### Tips
 * Firespitter Craft Info parts...
