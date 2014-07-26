@@ -1,8 +1,8 @@
-# Before you begin
+### Before you begin
 
-Ensure that you have installed all required dependencies, and updated them to the latest version(s).
+Ensure that you have installed the latest version of all required dependencies.
 
-# Step-by-step instructions
+### Step-by-step instructions
 
 **1) Place a _Mk 1-2 Command Pod_ (from the _Pods_ tab) into the assembly area**
 
@@ -100,10 +100,10 @@ When the Alpha4 key (4 in Windows) is pressed in-flight, this will initiate the 
 
 [screenshot goes here]
 
-# Action Groups Summary
+### Action Groups Summary
 * List entries here...
 
-# Tips
+### Tips
 * Firespitter Craft Info parts...
 * Avionics Ring usage...
 * Flag decal on BPC
