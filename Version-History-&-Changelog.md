@@ -1,3 +1,5 @@
+**NOTE:** Only versions from v1.9 onwards are available for download from this repository, as this was when the project was migrated to GitHub.
+
 ### v2.0 - 27 July 2014
 
 Changes / Fixes:
