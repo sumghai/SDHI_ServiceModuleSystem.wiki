@@ -7,8 +7,7 @@ This is the official wiki for the Sum Dum Heavy Industries (SDHI) Service Module
 ### On This Wiki
 
 * [[Dependencies & Supported Third Party Addons|Dependencies-&-Supported-Third-Party-Addons]]
-* Version History / Changelog
-  * _coming soon!_
+* [[Version History & Changelog|Version-History-&-Changelog]]
 * [[How to assemble & configure a complete SDHI CSM stack|How-to-assemble-&-configure-a-complete-SDHI-CSM-stack]]
 * [[Parts Guide|Parts-Guide]]
   * _individual part listings coming soon!_
