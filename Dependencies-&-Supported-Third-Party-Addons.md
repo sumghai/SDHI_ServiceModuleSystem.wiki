@@ -4,7 +4,7 @@ The SDHI Service Module System parts pack derives some of its functionality from
 
 These add-ons are mandatory - without them, many parts will not work properly.
 
-* **AnimatedDecouplers plugin (Starwaster)** - _[Info](https://github.com/Starwaster/AnimatedDecouplers) / [Download](https://github.com/Starwaster/AnimatedDecouplers/raw/master/AnimatedDecouplers.zip)_<br>
+* **AnimatedDecouplers plugin (Starwaster)** - _[Info](https://github.com/Starwaster/AnimatedDecouplers) / Download ([32-bit](https://github.com/Starwaster/AnimatedDecouplers/raw/master/AnimatedDecouplers.zip), [64-bit](https://github.com/Starwaster/AnimatedDecouplers/raw/X64/AnimatedDecouplers.x64.zip))_<br>
 Required for the Service Module and Avionics Ring umbilicals that animate when the Command Pod is decoupled
 
 * **Firespitter plugin (Snjo)** - _[Info](http://snjo.github.io/) / [Download](https://github.com/snjo/Firespitter/releases/)_<br>
