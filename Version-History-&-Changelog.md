@@ -1,5 +1,30 @@
 **NOTE:** Only versions from v1.9 onwards are available for download from this repository, as this was when the project was migrated to GitHub.
 
+### v2.1.1 - 21 August 2014
+
+Changes / Fixes:
+- Fixed TAC Life Support patch so that it only applies if TAC LS is actually installed.
+
+***
+
+### v2.1 - 7 August 2014
+
+Changes / Fixes:
+- Compatibility Patch for KSP 0.24.2
+- Native TAC Life Support compatibility
+    - Increased Mk1-2 Pod Food and Waste storage capacities
+    - Added Water, Oxygen, WasteWater and CarbonDioxide storage to Service Module
+    - Added Carbon Extractors and Water Filters to both Service Module and Avionics Ring
+    - A combined Command Pod / Service Module would thus contain up to eight Kerbin days' worth of provisions for its three crew
+- Fixed HotRockets! patch dependency checking
+    - If HotRockets! is not installed, LV-909 Liquid Fuel Engine (Fairingless) will revert gracefully to stock effects
+- RealChutes 1.2.4 compatibility fix
+    - SDHI TextureLibrary and ProceduralChute removed from parachute-equipped docking ports as they are no longer required
+    - Fixed missing drogue canopy texture
+    - WARNING: This is a craft and save-breaking change; it is recommended you abort / recover existing SDHI craft before installing this update
+
+***
+
 ### v2.0 - 27 July 2014
 
 Changes / Fixes:
