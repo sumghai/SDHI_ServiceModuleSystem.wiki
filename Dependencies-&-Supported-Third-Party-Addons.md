@@ -33,7 +33,10 @@ If installed, the Boost Protective Cover and Service Module Fairings will proper
   * **NOTE: When first installing FAR and/or SDHI, you *must* delete _CustomFARPartClassification.cfg_ from your _GameData\FerramAerospaceResearch\_ folder in order for FAR to properly rebuild its part classification definitions to include the SDHI parts**)
 <br><br>
 * **HotRockets! plugin (Nazari1382)** - _[Info & Download](http://forum.kerbalspaceprogram.com/threads/65754-HotRockets!-Particle-FX-Replacement-Tutorial)_<br>
-If installed, the LV-909 variant included in the Service Module pack will display improved particle effects in its exhaust 
+If installed, the LV-909 variant included in the Service Module pack will display improved particle effects in its exhaust
+
+* **Node Resizer plugin (Starwaster)** - _[Info](https://github.com/Starwaster/NodeResizer) / [Download] (https://github.com/Starwaster/NodeResizer/raw/master/ReleaseFiles/NodeResizer.Release.zip)_<br>
+If installed, will allow easier attachment of Avionics Ring part variant to heat shield in the VAB/SPH editor scenes
 
 * **TAC Life Support plugin (TaranisElsu)** - _[Info](http://forum.kerbalspaceprogram.com/threads/40667-0-23-0-23-5-WIP-TAC-Life-Support-0-8-22Dec) / [Download](https://github.com/taraniselsu/TacLifeSupport/releases)_<br>
 If installed, will add a total of Kerbin eight day's worth of life support provisions to the Mk1-2 Pod and Service Module, plus Carbon Extractors and Water Filters
