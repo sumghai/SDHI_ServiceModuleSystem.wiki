@@ -1,5 +1,23 @@
 **NOTE:** Only versions from v1.9 onwards are available for download from this repository, as this was when the project was migrated to GitHub.
 
+### v2.2.1 - 30 August 2014
+
+Changes / Fixes:
+ - Updated TAC Life Support patch for compatibility with new v0.10 version
+
+***
+
+### v2.2 - 29 August 2014
+
+Changes / Fixes:
+ - Added Node Resizer support
+    - This dynamically changes the stack nodes of the Avionics Ring and Heat Shield to size 0 while in the VAB/SPH editor scenes, allowing for easier attachment (and thus fixing the "bouncing" attachment node bug)
+    - When entering the flight scene, this automatically switches the node size back to 2 to ensure a strong structural connection as usual
+ - New meshes, graphics and better details for the FusTek Karmony hatch on the IACBM parachute-equipped docking port
+    - This is for compatibility / visual consistency with future versions of FusTek Station Parts
+
+***
+
 ### v2.1.1 - 21 August 2014
 
 Changes / Fixes:
