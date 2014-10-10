@@ -1,5 +1,23 @@
 **NOTE:** Only versions from v1.9 onwards are available for download from this repository, as this was when the project was migrated to GitHub.
 
+### v2.3 - 10 October 2014
+
+Changes / Fixes:
+ - Compatibility Patch for KSP 0.25.x
+ - Updated references and scaling factors in stock parts used by SDHI (such as the Fairingless LV-909 and Clamp-O-Tron Docking Port - Parachute version)
+ - Replaced FSanimateGeneric with new stock KSP ModuleAnimateGeneric
+    - IACBM fins, Boost Protect Cover hatch and Mk 1-2 Pod Umbilical Port remain toggleable in the VAB/SPH editor scenes
+    - Firespitter plugin is no longer required, and has been dropped from the list of dependencies
+ - Added fallback patch for stock parachute behaviour if RealChute is absent
+    - Note: RealChute is still the recommended default
+    - Stock parachute behaviour only deploys main chutes, and should only be used in an emergency as it may cause sudden or craft-damaging deacceleration upon deployment  
+
+Bugs/Known Issues
+ - Mk 1-2 Pod Umbilical Port is now also toggleable outside of the VAB/SPH editor scenes
+    - This is due to a limitation with the current stock KSP ModuleAnimateGeneric behaviour, but is not game-breaking.
+
+***
+
 ### v2.2.1 - 30 August 2014
 
 Changes / Fixes:
