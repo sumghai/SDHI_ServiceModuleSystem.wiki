@@ -7,9 +7,6 @@ These add-ons are mandatory - without them, many parts will not work properly.
 * **AnimatedDecouplers plugin (Starwaster)** - _[Info](https://github.com/Starwaster/AnimatedDecouplers) / Download ([32-bit](https://github.com/Starwaster/AnimatedDecouplers/raw/master/AnimatedDecouplers.zip), [64-bit](https://github.com/Starwaster/AnimatedDecouplers/raw/X64/AnimatedDecouplers.x64.zip))_<br>
 Required for the Service Module and Avionics Ring umbilicals that animate when the Command Pod is decoupled
 
-* **Firespitter plugin (Snjo)** - _[Info](http://snjo.github.io/) / [Download](https://github.com/snjo/Firespitter/releases/)_<br>
-Required for IACBM docking port guidance fin and Pod Boost Protective Cover crew hatch animations
-
 * **Klockheed Martian Special Parts plugin (dtobi)** - _[Info](http://forum.kerbalspaceprogram.com/threads/84224-Klockheed-Martian-Special-Parts-27-June-2014-Development-thread) / [KM Main Utilities Library Plugin Download](https://www.dropbox.com/sh/r93q90vpbeavoye/AAC1gKQ7mSXkt-P8cQkVGShda/KSP/Klockheed_Martian) + [KM Special Plugin Download](https://www.dropbox.com/sh/r93q90vpbeavoye/AAAXBsiKOUvP-Ft94Vv2Fi4Ga/KSP/Klockheed_Martian_Special)_<br>
 Required for the Heat Shield's self-inflating floatation collar
   * **NOTE: Due to the unusual way dtobi is packaging / distributing his plugins, you must download both in order for the floatation collar feature to work; you can just keep the plugins and safely delete his parts / sounds, as SDHI provides its own local copies of the inflation / deflation audio files**
