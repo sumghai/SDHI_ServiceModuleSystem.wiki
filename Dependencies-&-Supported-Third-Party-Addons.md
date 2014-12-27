@@ -28,7 +28,7 @@ If installed, the Boost Protective Cover and Service Module Fairings will proper
 If installed, the LV-909 variant included in the Service Module pack will display improved particle effects in its exhaust
 
 * **Klockheed Martian Special Parts (dtobi / raidernick)** - _[Info & Download](http://forum.kerbalspaceprogram.com/threads/84224-Klockheed-Martian-Special-Parts-27-June-2014-Development-thread)_<br>
-Required for the Heat Shield's self-inflating floatation collar
+If installed, the heat shield will be equipped with a self-inflating floatation collar
 
 * **Node Resizer (Starwaster)** - _[Info](https://github.com/Starwaster/NodeResizer) / [Download] (https://github.com/Starwaster/NodeResizer/raw/master/ReleaseFiles/NodeResizer.Release.zip)_<br>
 If installed, will allow easier attachment of Avionics Ring part variant to heat shield in the VAB/SPH editor scenes
