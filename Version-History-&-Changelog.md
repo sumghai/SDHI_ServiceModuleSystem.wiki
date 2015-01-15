@@ -1,5 +1,22 @@
 **NOTE:** Only versions from v1.9 onwards are available for download from this repository, as this was when the project was migrated to GitHub.
 
+### v2.4 - 27 December 2014
+
+Changes / Fixes:
+ - Compatibility Patch for KSP 0.90.0
+ - Added Editor Part List Filter By Manufacturer Icon for SDHI
+ - Heat shield floatation collar powered by Klockheed Martian Special Parts now considered an optional feature instead of a dependency
+
+Bugs/Known Issues
+ - In the VAB/SPH editor scenes, When surface-attaching solar panels and other small parts to the ribbed propulsion trunk segment of the Service Module, the parts will sometimes appear to be suspended a fair distance away from the surface
+    - The problem generally occurs when angle snap is enabled, possibly due to editor scene changes in KSP 0.90.0
+    - No known fix
+ - Part testing contracts are generated in Career Mode
+    - This not intended behaviour, since the SDHI SMS is intended to be tested as a complete assembled stack rather than in piecemeal
+    - A future update might include a proper contract for testing the SDHI SMS
+
+***
+
 ### v2.3 - 10 October 2014
 
 Changes / Fixes:
