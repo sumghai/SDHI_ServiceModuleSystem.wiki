@@ -138,8 +138,43 @@ SDHI SMS provides support for (but does not strictly require) other add-ons, whi
 
 #### 7.5 TAC Life Support
 
-TBA
+1. Install TAC Life Support
+2. Ensure that the period of a Kerbal day is set to six hours
+3. Build a vessel consisting of:
+    - A Mk1-2 Pod
+    - A SDHI 2.5m Heatshield
+    - A SDHI Service Module
+4. In the VAB, open up the TAC Life Support info window
+5. **Note down whether the vessel provides, for a crew of three**:
+    - eight Kerbal days of Food
+    - eight Kerbal days of Water
+    - eight Kerbal days of Oxygen
+    - eight Kerbal days of CarbonDioxide storage
+    - eight Kerbal days of Waste storage
+    - eight Kerbal days of WasteWater storage
 
 #### 7.6 Ship Manifest / Connected Living Spaces
 
-TBA
+1. Install Ship Manifest
+2. Install Connected Living Spaces
+3. Build a vessel consisting of:
+    - A Mk1-2 Pod, upside-down
+    - A Clamp-O-Tron docking port, also upside-down
+    - A SDHI Parachute-equipped docking port
+    - A Mk1-2 Pod
+    - RCS thrusters attached to the upper pod
+    - _The two docking ports should (natually) be docked facing each other_
+4. Fill the upper pod with Kerbals and empty the lower pod
+5. Load the vessel into the flight scene
+6. Open up the Debug window [Alt+F12]
+7. Press the "Hack Gravity" button
+8. Undock/detach/decouple the vessel
+9. Switch focus to the upper pod with the RCS thrusters
+10. Enable RCS
+11. Re-dock the upper pod with the lower pod
+12. **Note down whether Kerbals can be transferred between pods (you may have to open the hatch on the docking ports via the right-click GUI context menu)**
+
+### 8.0 Final Reporting
+Post your results as a response in [the official release thread](http://forum.kerbalspaceprogram.com/threads/52362-1-0-x-Experimental-Sum-Dum-Heavy-Industries-Service-Module-System-%28Dev-build-on-GitHub%29)*, and make sure it is formatted clearly (subheadings with concise bullet points of results is ideal).
+
+*Technically speaking, the dev thread is more suited for this purpose, but since most of the recent V3.0 discussion is already taking place in the release thread, we might as well keep things consolidated there this time.
