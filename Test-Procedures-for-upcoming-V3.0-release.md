@@ -85,3 +85,28 @@ _Note: MechJeb is useful for automating ascents during testing_
 23. **Note down whether the main tri-canopy parachute is deployed at around 1990m**
 24. **Note down whether main parachute gets cut after the pod lands safely**
 
+### 6.0 Dependency Fallback Checking for RealChute
+
+RealChute is considered a hard dependency, as the plugins allows for a realistic drogue-main parachute deployment scheme. 
+
+In the event that RealChutes is not available, however, the SDHI_SMS_MMPatch_StockParachuteFallback.cfg patch provides fallback functionality using stock parachutes.
+
+1. (Temporarily) uninstall RealChute
+2. Repeat **3.0 Pad Abort Testing**
+3. Reinstall RealChute
+
+### 7.0 Supported Add-on Checking
+
+SDHI SMS provides support for (but does not strictly require) other add-ons, which adds extra functionality to the SDHI CSM stack.
+
+#### 7.1 Deadly Reentry
+
+1. Install Deadly Reentry
+2. Repeat **5.0 Low Kerbin Orbit (LKO) Flight Testing**, and in particular:
+    - **Note down the consumption of AblativeShielding during reentry**
+    - **Note down whether the detached Service Module burns up during reentry**
+
+####
+
+
+1. 
