@@ -56,7 +56,7 @@ Make sure that you have _**both**_ RCS thrusters _**and**_ folding solar panels 
 16. **Note down whether main parachute gets cut after the pod lands safely**
 17. Revert to launch
 
-### 5.0 Low Kerbin Orbit (LKO) Flight Testing
+### 5.0 Low Kerbin Orbit (LKO) Flight Testing (stock aerodynamics)
 
 _Note: MechJeb is useful for automating ascents during testing_
 
