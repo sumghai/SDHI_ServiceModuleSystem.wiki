@@ -106,7 +106,40 @@ SDHI SMS provides support for (but does not strictly require) other add-ons, whi
     - **Note down the consumption of AblativeShielding during reentry**
     - **Note down whether the detached Service Module burns up during reentry**
 
-####
+#### 7.2 Ferram Aerospace Research
 
+1. Install Ferram Aerospace Research
+2. Repeat **5.0 Low Kerbin Orbit (LKO) Flight Testing**, and in particular:
+    - **Note down whether the RCS thrusters and solar panels under the SM fairings are experiencing zero drag**
+    - **Note down whether the docking port under the Boost Protect Cover is experiencing zero drag**
+    - **Note down whether the LES and Boost Protective Cover is jettisoned properly during normal staging**
+    - **Note down whether the exposed docking port is experiencing drag in atmosphere (or zero drag in vacuum)**
+    - **Note down whether the RCS thrusters and solar panels are experiencing drag in atmosphere (or zero drag in vacuum)**
 
-1. 
+#### 7.3 HotRockets!
+
+1. Install HotRockets!
+2. Repeat **5.0 Low Kerbin Orbit (LKO) Flight Testing**, and in particular:
+    - **Note whether the SDHI fairingless LV-909 display enhanced engine effects**
+
+#### 7.4 Klockheed Martian Special Parts
+
+1. Install Klockheed Martian Special Parts (just the plugin will suffice)
+2. Install Hyperedit
+3. Build a vessel consisting of:
+    - A Mk1-2 Pod
+    - A SDHI 2.5m Heatshield
+    - A SDHI Parachute-equipped docking port
+4. Load the vessel into the flight scene
+5. Use Hyperedit to spawn the vessel over a body of water at an altitude of >3000m
+6. Press the Land button again to ensure that the vessel is accelerating as it falls
+7. Deploy the parachute
+8. **Note down whether the inflatable collar deploys upon splashdown**
+
+#### 7.5 TAC Life Support
+
+TBA
+
+#### 7.6 Ship Manifest / Connected Living Spaces
+
+TBA
