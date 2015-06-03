@@ -11,7 +11,7 @@ The follow sections describe the recommended test procedure for volunteer tester
  - Install the latest versions of the following:
     - [SDHI SMS current dev build](https://github.com/sumghai/SDHI_ServiceModuleSystem/archive/master.zip)
     - [ModuleManager (2.6.5)](http://forum.kerbalspaceprogram.com/threads/55219-Module-Manager-2-2-0-%28July-18%29)
-    - [AnimatedDecouplers (1.1.0)](https://github.com/Starwaster/AnimatedDecouplers/releases)
+    - [AnimatedDecouplers (1.1.1)](https://github.com/Starwaster/AnimatedDecouplers/releases)
     - [RealChute (1.3.2.3)](http://forum.kerbalspaceprogram.com/threads/57988-0-24-x-RealChute-Parachute-Systems-Fixed-Seriously-v1-2-2-2-22-07-142)
     - [KSPX (0.2.9)](http://forum.kerbalspaceprogram.com/threads/107047-1-0-x-KSPX-Kerbal-Stock-Part-eXpansion-mod-reposted-v0-2-9-11-05-15) - we'll be using the LES from this parts pack as a matter of convenience
 
@@ -39,37 +39,36 @@ Make sure that you have _**both**_ RCS thrusters _**and**_ folding solar panels 
 ### 4.0 First Stage Abort Testing
 
 1. Load the lifter rocket onto the launchpad
-2. Press [T] to activate SAS
-3. Lower the throttle to 0%
-4. Activate the first stage engines and/or boosters
-5. Increase the throttle to 70~80%
-6. Maneuver the lifter rocket on a vertical ascent
-7. Once the rocket reaches and passes an altitude of 3000m, press [Backspace] to trigger the Abort sequence
-8. **Note down whether the LES pulls the pod away from the Service Module and the rest of the lifter rocket**
-9. Wait for the pod/LES combo to reach apogee (i.e. when it gradually slows to a stop momentarily in mid-air)
-10. Press [0] to jettison the LES and Boost Protect Cover
-11. **Note down whether the LES and Boost Protect Cover are jettisoned, with the BPC separation motors firing**
-12. As soon as the LES and Boost Protect Cover have cleared the pod, press [4] to deploy the parachutes
-13. **Note down whether the drogue double-canopy parachute is deployed**
-14. **Note down whether drogue parachute gets cut at around 2000m**
-15. **Note down whether the main tri-canopy parachute is deployed at around 1990m**
-16. **Note down whether main parachute gets cut after the pod lands safely**
-17. Revert to launch
+2. Lower the throttle to 0%
+3. Activate the first stage engines and/or boosters
+4. Increase the throttle to 70~80%
+5. Maneuver the lifter rocket on a vertical ascent
+6. Once the rocket reaches and passes an altitude of 3000m, press [Backspace] to trigger the Abort sequence
+7. **Note down whether the LES pulls the pod away from the Service Module and the rest of the lifter rocket**
+8. Wait for the pod/LES combo to reach apogee (i.e. when it gradually slows to a stop momentarily in mid-air)
+9. Press [0] to jettison the LES and Boost Protect Cover
+10. **Note down whether the LES and Boost Protect Cover are jettisoned, with the BPC separation motors firing**
+11. As soon as the LES and Boost Protect Cover have cleared the pod, press [4] to deploy the parachutes
+12. **Note down whether the drogue double-canopy parachute is deployed**
+13. **Note down whether drogue parachute gets cut at around 2000m**
+14. **Note down whether the main tri-canopy parachute is deployed at around 1990m**
+15. **Note down whether main parachute gets cut after the pod lands safely**
+16. Revert to launch
 
 ### 5.0 Low Kerbin Orbit (LKO) Flight Testing (stock aerodynamics)
 
 _Note: MechJeb is useful for automating ascents during testing_
 
 1. Load the lifter rocket onto the launchpad
-2. **Note down whether the RCS thrusters and solar panels under the SM fairings are experiencing zero drag**
-3. **Note down whether the docking port under the Boost Protect Cover is experiencing zero drag**
+2. **Note down whether the RCS thrusters and solar panels under the SM fairings have cD and drag vector values equal to zero**
+3. **Note down whether the docking port under the Boost Protect Cover has cD and drag vector values equal to zero**
 4. Launch the rocket
 5. Perform a gentle (3~5°) gravity turn during ascent
 6. **Note down whether the LES and Boost Protective Cover is jettisoned properly during normal staging**
-7. **Note down whether the exposed docking port is experiencing drag in atmosphere (or zero drag in vacuum)**
+7. **Note down whether the exposed docking port have non-zero have cD and drag vector values in atmosphere (or zero in vacuum)**
 8. Circularize to an equatorial orbit of 120km
 9. Use staging or press [2] to jettison SM fairings
-10. **Note down whether the RCS thrusters and solar panels are experiencing drag in atmosphere (or zero drag in vacuum)**
+10. **Note down whether the RCS thrusters and solar panels have non-zero have cD and drag vector values in atmosphere (or zero in vacuum)**
 11. Decouple CSM stack from lifter rocket upper stage
 12. Make one orbit around Kerbin
 13. Lower the vessel's periapsis to 15km
