@@ -56,3 +56,32 @@ Make sure that you have _**both**_ RCS thrusters _**and**_ folding solar panels 
 16. **Note down whether main parachute gets cut after the pod lands safely**
 17. Revert to launch
 
+### 5.0 Low Kerbin Orbit (LKO) Flight Testing
+
+_Note: MechJeb is useful for automating ascents during testing_
+
+1. Load the lifter rocket onto the launchpad
+2. **Note down whether the RCS thrusters and solar panels under the SM fairings are experiencing zero drag**
+3. **Note down whether the docking port under the Boost Protect Cover is experiencing zero drag**
+4. Launch the rocket
+5. Perform a gentle (3~5°) gravity turn during ascent
+6. **Note down whether the LES and Boost Protective Cover is jettisoned properly during normal staging**
+7. **Note down whether the exposed docking port is experiencing drag in atmosphere (or zero drag in vacuum)**
+8. Circularize to an equatorial orbit of 120km
+9. Use staging or press [2] to jettison SM fairings
+10. **Note down whether the RCS thrusters and solar panels are experiencing drag in atmosphere (or zero drag in vacuum)**
+11. Decouple CSM stack from lifter rocket upper stage
+12. Make one orbit around Kerbin
+13. Lower the vessel's periapsis to 15km
+14. Press [3] to jettison the Service Module
+15. **Note down whether the Service Module separates cleanly from the Command Pod**
+16. **Note down whether the Service Module umbilical moves out of the way**
+17. Allow the Command Pod to reenter Kerbin's atmosphere
+18. **Note down how much of the stock Ablator resource is consumed during reentry**
+19. Wait for the Command Pod to drop to an altitude of 10000km
+20. Press [4] to deploy the parachutes
+21. **Note down whether the drogue double-canopy parachute is deployed**
+22. **Note down whether drogue parachute gets cut at around 2000m**
+23. **Note down whether the main tri-canopy parachute is deployed at around 1990m**
+24. **Note down whether main parachute gets cut after the pod lands safely**
+
