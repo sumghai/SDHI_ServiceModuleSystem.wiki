@@ -11,7 +11,7 @@ The follow sections describe the recommended test procedure for volunteer tester
  - Install the latest versions of the following:
     - [SDHI SMS current dev build](https://github.com/sumghai/SDHI_ServiceModuleSystem/archive/master.zip)
     - [ModuleManager (2.6.5)](http://forum.kerbalspaceprogram.com/threads/55219-Module-Manager-2-2-0-%28July-18%29)
-    - [AnimatedDecouplers (1.1.1)](https://github.com/Starwaster/AnimatedDecouplers/releases)
+    - [AnimatedDecouplers (1.1.2)](https://github.com/Starwaster/AnimatedDecouplers/releases)
     - [RealChute (1.3.2.3)](http://forum.kerbalspaceprogram.com/threads/57988-0-24-x-RealChute-Parachute-Systems-Fixed-Seriously-v1-2-2-2-22-07-142)
     - [KSPX (0.2.9)](http://forum.kerbalspaceprogram.com/threads/107047-1-0-x-KSPX-Kerbal-Stock-Part-eXpansion-mod-reposted-v0-2-9-11-05-15) - we'll be using the LES from this parts pack as a matter of convenience
 
