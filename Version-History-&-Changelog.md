@@ -1,5 +1,26 @@
 **NOTE:** Only versions from v1.9 onwards are available for download from this repository, as this was when the project was migrated to GitHub.
 
+### v3.0.1 - 10 July 2015
+
+Changes / Fixes:
+ - Compatibility Patch for KSP 1.0.4
+ - Heat shield is now compatible with 1.0.4's updated thermal system
+    - Deadly Reentry support has also been updated accordingly, and the corresponding patch is now compatible with DRE 7.2.x
+ -  Fallback patch for stock parachute behaviour has been updated
+    - Deployment altitude increased to 1000m
+    - Minimum air pressure required to open reduced to 0.04 kPa
+    - Both values are comparable to stock parachute part performance
+    - Note: RealChute is still the recommended default
+
+Bugs/Known Issues
+ - Mk 1-2 Pod Umbilical Port is now also toggleable outside of the VAB/SPH editor scenes
+    - This is due to a limitation with the current stock KSP ModuleAnimateGeneric behaviour, but is not game-breaking.
+ - Part testing contracts are generated in Career Mode
+    - This not intended behaviour, since the SDHI SMS is intended to be tested as a complete assembled stack rather than in piecemeal
+    - A future update might include a proper contract for testing the SDHI SMS
+
+***
+
 ### v3.0 - 11 June 2015
 
 WARNING: This is a potentially craft and save-breaking update; it is recommended you abort / recover existing SDHI craft before installing this update
