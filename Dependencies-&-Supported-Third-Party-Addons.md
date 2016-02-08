@@ -17,24 +17,14 @@ Required for the docking ports to properly deploy the sequenced drogue-mains par
 
 These add-ons are highly recommended but otherwise optional - if they are installed along with this parts pack, certain additional features may become available.
 
-* **Deadly Reentry Continued (NathanKell / Starwaster)** - _[Info](http://forum.kerbalspaceprogram.com/threads/54954-0-23-5-Deadly-Reentry-Continued-v4-7-5-5-14) / [Download](https://github.com/Starwaster/DeadlyReentry/releases)_<br>
+* **Deadly Reentry Continued (Starwaster)** - _[Info](http://forum.kerbalspaceprogram.com/threads/54954-0-23-5-Deadly-Reentry-Continued-v4-7-5-5-14) / [Download](https://github.com/Starwaster/DeadlyReentry/releases)_<br>
 If installed, the SDHI Heat Shield will protect the Mk1-2 Pod from the heat and stresses of atmospheric reentry; most other Service Module components will also consistently be burned up when deorbited
 
 * **Ferram Aerospace Research (ferram4)** - _[Info](http://forum.kerbalspaceprogram.com/threads/20451-0-24-2-Ferram-Aerospace-Research-v0-14-1-1-7-25-14) / [Download](https://github.com/ferram4/Ferram-Aerospace-Research/releases/)_<br>
-If installed, the Boost Protective Cover and Service Module Fairings will properly shield other components from aerodynamic stresses experienced during launch, reducing drag and making your rockets more efficient at getting into orbit<br>
-  * **NOTE: When first installing FAR and/or SDHI, you *must* delete _CustomFARPartClassification.cfg_ from your _GameData\FerramAerospaceResearch\_ folder in order for FAR to properly rebuild its part classification definitions to include the SDHI parts**)
-<br><br>
-* **HotRockets! (Nazari1382)** - _[Info & Download](http://forum.kerbalspaceprogram.com/threads/65754-HotRockets!-Particle-FX-Replacement-Tutorial)_<br>
-If installed, the LV-909 variant included in the Service Module pack will display improved particle effects in its exhaust
-
-* **Klockheed Martian Special Parts (dtobi / raidernick)** - _[Info & Download](http://forum.kerbalspaceprogram.com/threads/84224-Klockheed-Martian-Special-Parts-27-June-2014-Development-thread)_<br>
-If installed, the heat shield will be equipped with a self-inflating floatation collar
-
-* **Node Resizer (Starwaster)** - _[Info](https://github.com/Starwaster/NodeResizer) / [Download] (https://github.com/Starwaster/NodeResizer/raw/master/ReleaseFiles/NodeResizer.Release.zip)_<br>
-If installed, will allow easier attachment of Avionics Ring part variant to heat shield in the VAB/SPH editor scenes
+If installed, the Boost Protective Cover and Service Module Fairings will properly shield other components from aerodynamic stresses experienced during launch, reducing drag and making your rockets more efficient at getting into orbit
 
 * **TAC Life Support (TaranisElsu)** - _[Info](http://forum.kerbalspaceprogram.com/threads/40667-0-23-0-23-5-WIP-TAC-Life-Support-0-8-22Dec) / [Download](https://github.com/taraniselsu/TacLifeSupport/releases)_<br>
 If installed, will add a total of Kerbin eight day's worth of life support provisions to the Mk1-2 Pod and Service Module, plus Carbon Extractors and Water Filters
 
-* **Ship Manifest (Papa_Joe)** - _[Info](http://forum.kerbalspaceprogram.com/threads/62270-0-23-5-Ship-Manifest-%28Crew-Science-Resources%29-v0-23-5-3-2-2-2-May-14) / [Download](https://github.com/PapaJoesSoup/ShipManifest/releases)_ and **Connected Living Spaces API (codepoet)** - _[Info](http://forum.kerbalspaceprogram.com/threads/70161-0-23-5-Connected-Living-Space-%28API%29-v1-0-4-1-%288th-May-2014%29) / [Download](https://github.com/codepoetpbowden/ConnectedLivingSpace/releases/)_<br>
+* **Ship Manifest** - _[Info](http://forum.kerbalspaceprogram.com/threads/62270-0-23-5-Ship-Manifest-%28Crew-Science-Resources%29-v0-23-5-3-2-2-2-May-14) / [Download](https://github.com/PapaJoesSoup/ShipManifest/releases)_ and **Connected Living Spaces API (Papa_Joe)** - _[Info](http://forum.kerbalspaceprogram.com/threads/70161-0-23-5-Connected-Living-Space-%28API%29-v1-0-4-1-%288th-May-2014%29) / [Download](https://github.com/codepoetpbowden/ConnectedLivingSpace/releases/)_<br>
 If installed, crew can be transferred between vessels that use the parachute-equipped docking ports included in the Service Module pack
