@@ -28,4 +28,4 @@ If installed, the Boost Protective Cover and Service Module Fairings will proper
 If installed, will add a total of Kerbin eight day's worth of life support provisions to the Mk1-2 Pod and Service Module, plus Carbon Extractors and Water Filters
 
 * **Ship Manifest** - _[Info](http://forum.kerbalspaceprogram.com/threads/62270-0-23-5-Ship-Manifest-%28Crew-Science-Resources%29-v0-23-5-3-2-2-2-May-14) / [Download](https://github.com/PapaJoesSoup/ShipManifest/releases)_ and **Connected Living Spaces API (Papa_Joe)** - _[Info](http://forum.kerbalspaceprogram.com/threads/70161-0-23-5-Connected-Living-Space-%28API%29-v1-0-4-1-%288th-May-2014%29) / [Download](https://github.com/codepoetpbowden/ConnectedLivingSpace/releases/)_<br>
-If installed, crew can be transferred between vessels that use the parachute-equipped docking ports included in the Service Module pack
+If installed, crew transfer will be realistically limited to through the parachute-equipped docking ports
