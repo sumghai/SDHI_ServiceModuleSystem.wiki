@@ -9,7 +9,7 @@ Required for the Service Module and Avionics Ring umbilicals that animate when t
 * **ModuleManager (sarbian)** - _[Info & Download](http://forum.kerbalspaceprogram.com/threads/55219-Module-Manager-2-2-0-%28July-18%29)_<br>
 Required for applying patches that modify stock parts to make them work with the Service Module pack
 
-* **Wenkel Corporation RealChute Parachute Systems (stupid_chris)** - _[Info](http://forum.kerbalspaceprogram.com/threads/57988-0-24-x-RealChute-Parachute-Systems-Fixed-Seriously-v1-2-2-2-22-07-142) & [Download](https://github.com/StupidChris/RealChute/releases)_<br>
+* **Wenkel Corporation RealChute Parachute Systems (stupid_chris)** - _[Info](http://forum.kerbalspaceprogram.com/threads/57988-0-24-x-RealChute-Parachute-Systems-Fixed-Seriously-v1-2-2-2-22-07-142) / [Download](https://github.com/StupidChris/RealChute/releases)_<br>
 Required for the docking ports to properly deploy the sequenced drogue-mains parachute system
 
 
