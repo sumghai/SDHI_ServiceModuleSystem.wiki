@@ -4,8 +4,9 @@ The SDHI Service Module System parts pack derives some of its functionality from
 
 These add-ons are mandatory - without them, many parts will not work properly.
 
-* **AnimatedDecouplers (Starwaster)** - _[Info](https://github.com/Starwaster/AnimatedDecouplers) / Download ([32-bit](https://github.com/Starwaster/AnimatedDecouplers/releases/), [64-bit](https://github.com/Starwaster/AnimatedDecouplers/releases/))_<br>
+* **AnimatedDecouplers (Starwaster)** - _[Info](https://github.com/Starwaster/AnimatedDecouplers) / [Download](https://github.com/Starwaster/AnimatedDecouplers/releases/)_<br>
 Required for the Service Module and Avionics Ring umbilicals that animate when the Command Pod is decoupled
+
 * **ModuleManager (sarbian)** - _[Info & Download](http://forum.kerbalspaceprogram.com/threads/55219-Module-Manager-2-2-0-%28July-18%29)_<br>
 Required for applying patches that modify stock parts to make them work with the Service Module pack
 
