@@ -116,11 +116,11 @@ Make sure that its staging icon (the horizontal decoupler symbol) is in Stage 4,
 
 ***
 
-**14) Add your choice of Launch Escape System (LES) or Escape Tower**
+**14) Add the _SDHI Launch Escape System_ (from the _Utility_ tab), then disable its RCS thrusters via the right-click context menu**
 
-Here we're using the KSPX Escape Tower, but you may use any other similar abort systems from third-party add-ons (or even build your own from stock parts).
+We will be reactivating the LES's steering motor RCS thrusters via the Abort action group later, so don't panic.
 
-In all cases, make sure that their associated staging icons (such as the solid booster rocket symbols) are in Stage 4, as during normal flight, the abort system will be jettisoned along with the BPC.
+Make sure that its staging icon (the solid booster rocket symbols) are in Stage 4, as during normal flight, the abort system will be jettisoned along with the BPC.
 
 [[images/tutorial_step14.png]]
 
