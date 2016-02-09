@@ -82,21 +82,21 @@ When the Alpha2 key (2 in Windows) is pressed in-flight, this will automatically
 
 When the Alpha3 key (3 in Windows) is pressed in-flight, this will decouple the command pod from the Service Module. This should be reserved for normal / end-of-mission decoupling, as we will be handling abort scenarios separately.
 
-This decoupler was deliberately designed not to be staged, to prevent accidentally leaving a command pod in orbit without a means to retro-burn.
+This decoupler was deliberately designed not to be staged, to prevent accidentally leaving a command pod in orbit without a means to deorbit it and bring the crew home safely.
 
 [[images/tutorial_step10.png]]
 
 ***
 
-**11) In Action Group editing mode, assign the parachute-equipped docking port's _Deploy chute_ action to _Custom04_**
+**11) In Action Group editing mode, assign the parachute-equipped docking port's _Arm parachute_ action to _Custom04_**
 
-When the Alpha4 key (4 in Windows) is pressed in-flight, this will initiate the drogue-mains parachute deployment sequence.
+When the Alpha4 key (4 in Windows) is pressed in-flight, this will arm the drogue-mains parachute deployment sequence to automatically activate at an altitude of 12.5km.
 
 [[images/tutorial_step11.png]]
 
 ***
 
-**12) Add the _SDHI 2.5m Service Module Fairings_ (from the _Aerodynamic_ tab) to the floating "helper" attach nodes on the adapter**
+**12) Add the _SDHI 2.5m Service Module Fairings_ (from the _Aerodynamic_ tab) to the floating "helper" attach nodes on the Service Module**
 
 Make sure that their staging icons (the vertical decoupler symbols) are in Stage 3, as the fairings need to be jettisoned before the CSM stack separates from the rest of your lifter rocket.
 
