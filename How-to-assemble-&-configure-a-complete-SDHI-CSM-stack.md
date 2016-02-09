@@ -42,11 +42,11 @@ For the purposes of this guide, we're using the Clamp-O-Tron version. Make sure 
 
 ***
 
-**6) Add the _LV-909 Liquid Fuel Engine (Fairingless)_ (from the _Propulsion_ tab) to the bottom of the stack**
+**6) Add the _LV-909 Liquid Fuel Engine (Fairingless)_ (from the _Engines_ tab) to the bottom of the stack**
 
 This is a special version of the stock LV-909 engine that does not come with automatic fairings, since we will be encapsulating the Service Module within its own fairing system.
 
-Make sure that its staging icon (the liquid rocket engine symbol) is in Stage 2.
+Make sure that its staging icon (the liquid rocket engine symbol) is in Stage 1.
 
 [[images/tutorial_step6.png]]
 
