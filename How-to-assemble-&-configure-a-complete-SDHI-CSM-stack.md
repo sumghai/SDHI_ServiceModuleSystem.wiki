@@ -154,11 +154,11 @@ TIP: Have your second stage main engine in the same stage as the Boost Protectiv
 [[images/tutorial_step17.png]]
 
 ### Action Groups Summary
-* **Custom02**: Side fairing jettison, deploy solar panels / antennae
+* **Custom02**: Deploy solar panels / antennae
 * **Custom03**: Command Pod / Service Module decoupling (normal, end-of-mission)
-* **Custom04**: Deploy / arm drogue-mains parachutes
+* **Custom04**: Arm drogue-mains parachutes
 * **Custom10**: Boost Protective Cover jettison (post-abort)
-* **Abort**: Activate Escape Tower, Command Pod / Service Module decoupling (emergency)
+* **Abort**: Activate Launch Escape System, LES steering thrusters, Command Pod / Service Module decoupling (emergency)
 
 ### Tips
 * If you have access to the Info Popup feature from the Firespitter plugin (e.g. Firespitter's _**FS3I Info popup**_, B9 Aerospace's _**Info Drive**_), you can add such a part to your vessel and use it to document the aforementioned Action Group settings, as an in-flight manual of sorts.
