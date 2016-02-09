@@ -22,8 +22,6 @@ The umbilical port is a static model with no actual functionality, but provide a
 
 **3) Add the _SDHI 2.5m Heat Shield_ (from the _Structural_ tab) to the bottom of the pod**
 
-You may also wish to make sure that the auto-triggering inflation collar is enabled, by right-clicking on the heat shield and checking to see if the _Auto Deploy_ option is _Enabled_.
-
 [[images/tutorial_step3.png]]
 
 ***
