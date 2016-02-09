@@ -126,7 +126,7 @@ Make sure that its staging icon (the solid booster rocket symbols) are in Stage 
 
 ***
 
-**15) In Action Group editing mode, assign the Boost Protective Cover's _Decouple_ and _Active Engine_ actions to Custom10**
+**15) In Action Group editing mode, assign the Boost Protective Cover's _Decouple_ and _Activate Engine_ actions to Custom10**
 
 When the Alpha0 key (0 in Windows) is pressed in-flight, the BPC will be jettisoned from the CSM stack.
 
