@@ -126,15 +126,7 @@ Make sure that its staging icon (the solid booster rocket symbols) are in Stage 
 
 ***
 
-**15) In Action Group editing mode, assign the side fairings' _Decouple_ action to Custom02**
-
-When the Alpha2 key (2 in Windows) is pressed in-flight, because the fairings are bound to the same action group as all the orbital accessories described in steps **8)** and **9)**, they will automatically jettison just before the accessories are deployed.
-
-[[images/tutorial_step15.png]]
-
-***
-
-**16) In Action Group editing mode, assign the Boost Protective Cover's _Decouple_ and _Active Engine_ actions to Custom10**
+**15) In Action Group editing mode, assign the Boost Protective Cover's _Decouple_ and _Active Engine_ actions to Custom10**
 
 When the Alpha0 key (0 in Windows) is pressed in-flight, the BPC will be jettisoned from the CSM stack.
 
@@ -143,23 +135,23 @@ A couple of things to note:
 * It may seem redundant to manually assign an action to jettison the BPC, when it is already going to be staged during normal flight. However, after triggering an emergency abort sequence, it is preferable to be able to discard the BPC with one keypress rather than spamming the spacebar to trigger it via staging.
 * By itself, the decoupler on the BPC does not provide sufficient force to push itself away from the Command Pod (stronger decouplers would have destroyed the parachute-equipped docking ports). Hence, a number of miniature solid rocket boosters have been added to the BPC to gently push the cover away from the pod.
 
+[[images/tutorial_step15.png]]
+
+***
+
+**16) In Action Group editing mode, assign the Launch Escape System's _Activate Engine_ and _Toggle RCS Thrust_ actions, as well as the Service Module's _Decouple_ action, to Abort**
+
+When the Abort key (Backspace in Windows) is pressed in-flight, the Command Pod will be severed from the Service Module and be pulled away by the Escape Tower. At the same time, the steering motor RCS thrusters on the LES will get reactivated, allowing the Pod to be steered in mid-air during abort.
+
 [[images/tutorial_step16.png]]
 
 ***
 
-**17) In Action Group editing mode, assign the Service Module's _Decouple_ and the Escape Tower's _Activate Engine_ actions to Abort**
-
-When the Abort key (Backspace in Windows) is pressed in-flight, the Command Pod will be severed from the Service Module and be pulled away by the Escape Tower.
-
-[[images/tutorial_step17.png]]
-
-***
-
-**18) Build the rest of your lifter rocket**
+**17) Build the rest of your lifter rocket**
 
 TIP: Have your second stage main engine in the same stage as the Boost Protective Cover and the Escape Tower, so that during normal flight the latter items will be discarded when the second stage engines are first fired.
 
-[[images/tutorial_step18.png]]
+[[images/tutorial_step17.png]]
 
 ### Action Groups Summary
 * **Custom02**: Side fairing jettison, deploy solar panels / antennae
