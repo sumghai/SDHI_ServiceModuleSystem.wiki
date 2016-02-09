@@ -36,9 +36,7 @@ For the purposes of this guide, we're using the Clamp-O-Tron version. Make sure 
 
 ***
 
-**5) Add the _SDHI 2.5m Service Module_ (from the _Propulsion_ tab) to the bottom of the stack**
-
-Make sure that its staging icon (the horizontal decoupler symbol) is in Stage 1. This is mainly for visual clarity during assembly, as we will see shortly.
+**5) Add the _SDHI 2.5m Service Module_ (from the _Fuel Tanks_ tab) to the bottom of the stack**
 
 [[images/tutorial_step5.png]]
 
