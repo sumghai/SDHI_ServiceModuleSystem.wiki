@@ -52,9 +52,9 @@ Make sure that its staging icon (the liquid rocket engine symbol) is in Stage 1.
 
 ***
 
-**7) Add the _SDHI 2.5m Service Module Adapter_ (from the _Aerodynamic_ tab) to the bottom of the stack**
+**7) Add the _SDHI 2.5m Service Module Adapter_ (from the _Aerodynamics_ tab) to the bottom of the stack**
 
-Make sure that its staging icon (the horizontal decoupler symbol) is in Stage 2, along with the LV-909 engine. You don't want to confuse it with the Service Module's built-in decoupler.
+Make sure that its staging icon (the horizontal decoupler symbol) is in Stage 2.
 
 [[images/tutorial_step7.png]]
 
@@ -64,7 +64,7 @@ Make sure that its staging icon (the horizontal decoupler symbol) is in Stage 2,
 
 The fairing panels we will add in later steps will protect these from aerodynamic stresses during launch.
 
-Here we're using a mix of stock and third-party add-on parts; feel free to choose accessories that best fit your specific mission requirements.
+Here we're using stock parts; feel free to choose accessories from stock or third-party add-ons that best fit your specific mission requirements.
 
 [[images/tutorial_step8.png]]
 
