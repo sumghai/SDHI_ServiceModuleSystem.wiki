@@ -38,6 +38,8 @@ For the purposes of this guide, we're using the Clamp-O-Tron version. Make sure 
 
 **5) Add the _SDHI 2.5m Service Module_ (from the _Fuel Tanks_ tab) to the bottom of the stack**
 
+Note: If you have MechJeb installed, the Service Module may show up in the staging list as a vertical decoupler - you can safely ignore it as the Service Module decoupler already has its staging functionality disabled. (Alternatively, you can move it to an extra stage between the Command Pod and the engine in the next step)
+
 [[images/tutorial_step5.png]]
 
 ***
