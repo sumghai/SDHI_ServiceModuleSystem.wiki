@@ -143,7 +143,7 @@ A couple of things to note:
 
 **16) In Action Group editing mode, assign the Launch Escape System's _Activate Engine_ and _Toggle RCS Thrust_ actions, as well as the Service Module's _Decouple_ action, to Abort**
 
-When the Abort key (Backspace in Windows) is pressed in-flight, the Command Pod will be severed from the Service Module and be pulled away by the Escape Tower. At the same time, the steering motor RCS thrusters on the LES will get reactivated, allowing the Pod to be steered in mid-air during abort.
+When the Abort key (Backspace in Windows) is pressed in-flight, the Command Pod will be severed from the Service Module and be pulled away by the Launch Escape System. At the same time, the steering motor RCS thrusters on the LES will get reactivated, allowing the Pod to be steered in mid-air during abort.
 
 [[images/tutorial_step16.png]]
 
@@ -151,7 +151,7 @@ When the Abort key (Backspace in Windows) is pressed in-flight, the Command Pod 
 
 **17) Build the rest of your lifter rocket**
 
-TIP: Have your second stage main engine in the same stage as the Boost Protective Cover and the Escape Tower, so that during normal flight the latter items will be discarded when the second stage engines are first fired.
+TIP: Have your second stage main engine in the same stage as the Boost Protective Cover and the Launch Escape System, so that during normal flight the latter items will be discarded when the second stage engines are first fired.
 
 [[images/tutorial_step17.png]]
 
