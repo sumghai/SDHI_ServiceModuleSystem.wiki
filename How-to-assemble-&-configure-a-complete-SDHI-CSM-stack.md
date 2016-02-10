@@ -38,8 +38,6 @@ For the purposes of this guide, we're using the Clamp-O-Tron version. Make sure 
 
 **5) Add the _SDHI 2.5m Service Module_ (from the _Fuel Tanks_ tab) to the bottom of the stack**
 
-Make sure that its staging icon (the horizontal decoupler symbol) is in Stage 1. This is mainly for visual clarity during assembly, as we will see shortly.
-
 [[images/tutorial_step5.png]]
 
 ***
@@ -48,7 +46,7 @@ Make sure that its staging icon (the horizontal decoupler symbol) is in Stage 1.
 
 This is a special version of the stock LV-909 engine that does not come with automatic fairings, since we will be encapsulating the Service Module within its own fairing system.
 
-Make sure that its staging icon (the liquid rocket engine symbol) is in Stage 2.
+Make sure that its staging icon (the liquid rocket engine symbol) is in Stage 1.
 
 [[images/tutorial_step6.png]]
 
@@ -56,7 +54,7 @@ Make sure that its staging icon (the liquid rocket engine symbol) is in Stage 2.
 
 **7) Add the _SDHI 2.5m Service Module Adapter_ (from the _Aerodynamics_ tab) to the bottom of the stack**
 
-Make sure that its staging icon (the horizontal decoupler symbol) is in Stage 3.
+Make sure that its staging icon (the horizontal decoupler symbol) is in Stage 2.
 
 [[images/tutorial_step7.png]]
 
@@ -100,7 +98,7 @@ When the Alpha4 key (4 in Windows) is pressed in-flight, this will arm the drogu
 
 **12) Add the _SDHI 2.5m Service Module Fairings_ (from the _Aerodynamic_ tab) to the floating "helper" attach nodes on the Service Module**
 
-Make sure that their staging icons (the vertical decoupler symbols) are in Stage 4, as the fairings need to be jettisoned before the CSM stack separates from the rest of your lifter rocket.
+Make sure that their staging icons (the vertical decoupler symbols) are in Stage 3, as the fairings need to be jettisoned before the CSM stack separates from the rest of your lifter rocket.
 
 TIP: To place the fairings on both sides simultaneously, set your _Symmetry Mode_ to 2x and enable _Angle Snap_.
 
@@ -112,7 +110,7 @@ TIP: To place the fairings on both sides simultaneously, set your _Symmetry Mode
 
 The slot cutout in the BPC should be aligned with the umbilical on the Service Module.
 
-Make sure that its staging icon (the horizontal decoupler symbol) is in Stage 5, as during normal flight, the BPC needs to be jettisoned before the side fairings.
+Make sure that its staging icon (the horizontal decoupler symbol) is in Stage 4, as during normal flight, the BPC needs to be jettisoned before the side fairings.
 
 [[images/tutorial_step13.png]]
 
@@ -122,7 +120,7 @@ Make sure that its staging icon (the horizontal decoupler symbol) is in Stage 5,
 
 We will be reactivating the LES's steering motor RCS thrusters via the Abort action group later, so don't panic.
 
-Make sure that its staging icon (the solid booster rocket symbols) are in Stage 5, as during normal flight, the abort system will be jettisoned along with the BPC.
+Make sure that its staging icon (the solid booster rocket symbols) are in Stage 4, as during normal flight, the abort system will be jettisoned along with the BPC.
 
 [[images/tutorial_step14.png]]
 
