@@ -1,3 +1,0 @@
-[[images/system_overview.png]]
-
-Full list of parts, descriptions and specs will (hopefully) go here...
