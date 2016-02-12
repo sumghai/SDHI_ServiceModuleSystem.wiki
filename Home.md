@@ -11,7 +11,7 @@ This is the official wiki for the Sum Dum Heavy Industries (SDHI) Service Module
 * [[How to assemble & configure a complete SDHI CSM stack|How-to-assemble-&-configure-a-complete-SDHI-CSM-stack]]
 * [Additional Links & Resources](#additional-links--resources)
 
-The information provided here includes a [[how-to guide|How-to-assemble-&-configure-a-complete-SDHI-CSM-stack]] for assembling and configuring a Command-Service Module (CSM) stack using these parts, [[a list of dependencies required and third-party add-ons|Dependencies-&-Supported-Third-Party-Addons]] supported by this pack and [links to additional resources](#additional-links--resources).
+The information provided here includes a [[how-to guide|How-to-assemble-&-configure-a-complete-SDHI-CSM-stack]] for assembling and configuring a Command-Service Module (CSM) stack using these parts, [[a list of dependencies required and third-party add-ons|Dependencies-&-Supported-Third-Party-Addons]] supported by this pack, as well as [links to additional resources](#additional-links--resources).
 
 ### Additional Links & Resources
 
