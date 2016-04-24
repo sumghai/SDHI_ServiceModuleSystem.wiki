@@ -44,9 +44,9 @@ Note: If you have MechJeb installed, the Service Module may show up in the stagi
 
 ***
 
-**6) Add the _LV-909 Liquid Fuel Engine (Fairingless)_ (from the _Engines_ tab) to the bottom of the stack**
+**6) Add the _LV-909 Liquid Fuel Engine_ (from the _Engines_ tab) to the bottom of the stack**
 
-This is a special version of the stock LV-909 engine that does not come with automatic fairings, since we will be encapsulating the Service Module within its own fairing system.
+By default, stock engines come with fairings that automatically appear when a decoupler or other part is directly stacked beneath it. But since we will be encapsulating the Service Module within its own fairing system, right-click on the engine and disable the shroud.
 
 Make sure that its staging icon (the liquid rocket engine symbol) is in Stage 1.
 
