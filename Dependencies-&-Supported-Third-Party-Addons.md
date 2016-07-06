@@ -21,7 +21,7 @@ These add-ons are highly recommended but otherwise optional - if they are instal
 * **Deadly Reentry Continued (Starwaster)** - _[Info](http://forum.kerbalspaceprogram.com/threads/54954-0-23-5-Deadly-Reentry-Continued-v4-7-5-5-14) / [Download](https://github.com/Starwaster/DeadlyReentry/releases)_<br>
 If installed, the SDHI Heat Shield will protect the Mk1-2 Pod from the heat and stresses of atmospheric reentry; most other Service Module components will also consistently be burned up when deorbited
 
-* **TAC Life Support (TaranisElsu)** - _[Info](http://forum.kerbalspaceprogram.com/threads/40667-0-23-0-23-5-WIP-TAC-Life-Support-0-8-22Dec) / [Download](https://github.com/taraniselsu/TacLifeSupport/releases)_<br>
+* **TAC Life Support (TaranisElsu / danfarnst)** - _[Info](http://forum.kerbalspaceprogram.com/index.php?/topic/139589-113-tac-life-support-v0122-release-03-july-2016/) / [Download](https://github.com/KSP-RO/TacLifeSupport/releases)_<br>
 If installed, will add a total of Kerbin eight day's worth of life support provisions to the Mk1-2 Pod and Service Module, plus Carbon Extractors and Water Filters
 
 * **Ship Manifest** - _[Info](http://forum.kerbalspaceprogram.com/threads/62270-0-23-5-Ship-Manifest-%28Crew-Science-Resources%29-v0-23-5-3-2-2-2-May-14) / [Download](https://github.com/PapaJoesSoup/ShipManifest/releases)_ and **Connected Living Spaces API (Papa_Joe)** - _[Info](http://forum.kerbalspaceprogram.com/threads/70161-0-23-5-Connected-Living-Space-%28API%29-v1-0-4-1-%288th-May-2014%29) / [Download](https://github.com/codepoetpbowden/ConnectedLivingSpace/releases/)_<br>
