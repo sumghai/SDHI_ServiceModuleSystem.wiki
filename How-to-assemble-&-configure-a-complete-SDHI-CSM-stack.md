@@ -102,7 +102,7 @@ When the Alpha4 key (4 in Windows) is pressed in-flight, this will arm the drogu
 
 Make sure that their staging icons (the vertical decoupler symbols) are in Stage 3, as the fairings need to be jettisoned before the CSM stack separates from the rest of your lifter rocket.
 
-TIP: To place the fairings on both sides simultaneously, set your _Symmetry Mode_ to 2x and enable _Angle Snap_.
+TIP: To place the fairings on all three sides simultaneously, set your _Symmetry Mode_ to 3x and enable _Angle Snap_.
 
 [[images/tutorial_step12.png]]
 
