@@ -1,5 +1,21 @@
 **NOTE:** Only versions from v1.9 onwards are available for download from this repository, as this was when the project was migrated to GitHub.
 
+### v3.2 - 8 July 2016
+
+WARNING: This is a craft and save-breaking update; it is recommended you abort / recover existing SDHI craft before installing this update
+
+Changes / Fixes:
+ - Compatibility Patch for KSP 1.1.3
+ - All models have been re-scaled to actual size in-game
+ - Side fairings have been overhauled
+ 	 - They now split into thirds rather than halves, and include built-in solid rocket jettison motors to help push the panels away cleanly after separation
+ - The parachute-equipped IACBM docking port has been updated to match the new design from FusTek Station Parts
+ 	 - The ports will now enforce docking orientation angles at 90 degree increments
+ - Updated support for tg626's Kerbal Optical Alignment System (KOAS) mod, previously known as the Docking Target mod
+     - This adds an inline docking camera and target to the parachute-equipped SDHI Clamp-o-Tron docking port
+
+***
+
 ### v3.1.1 - 23 April 2016
 
 Changes / Fixes:
