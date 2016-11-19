@@ -1,5 +1,19 @@
 **NOTE:** Only versions from v1.9 onwards are available for download from this repository, as this was when the project was migrated to GitHub.
 
+### v3.2.1 - 20 November 2016
+
+WARNING: This is a craft and save-breaking update; it is recommended you abort / recover existing SDHI craft before installing this update
+
+Changes / Fixes:
+ - Compatibility Patch for KSP 1.2.1
+ - Service Module and Avionics Ring tweaks
+     - Increased reaction wheel torque from 5 to 15 kN/m
+	 - Set SAS to standalone operation, allowing crafts with inexperienced crew to have full SAS capaibility
+ - Mk1-2 Pod Aeroshroud colliders are now manifold (closed) meshes
+ - Launch Escape System (LES) pitch control motor RCS thrusters now have custom flame and sound effects
+
+***
+
 ### v3.2 - 8 July 2016
 
 WARNING: This is a craft and save-breaking update; it is recommended you abort / recover existing SDHI craft before installing this update
