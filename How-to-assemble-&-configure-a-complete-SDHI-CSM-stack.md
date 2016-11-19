@@ -26,7 +26,7 @@ The umbilical port is a static model with no actual functionality, but provide a
 
 ***
 
-**4) Add either the _Clamp-O-Tron Docking Port - Parachute version_ or the _IACBM 1.25m - Parachute version_ (from the _Utility_ tab) to the bottom of the pod**
+**4) Add either the _Clamp-O-Tron Docking Port - Parachute version_ or the _IACBM 1.25m - Parachute version_ (from the _Parachute_ tab) to the bottom of the pod**
 
 Your choice of docking port depends on what sort of vessels you plan to dock with - the Clamp-O-Tron version is compatible with the classic Clamp-O-Tron docking port from the stock KSP game, while the IACBM used for FusTek Station Parts.
 
