@@ -20,7 +20,7 @@ The umbilical port is a static model with no actual functionality, but provide a
 
 ***
 
-**3) Add the _SDHI 2.5m Heat Shield_ (from the _Structural_ tab) to the bottom of the pod**
+**3) Add the _SDHI 2.5m Heat Shield_ (from the _Thermal_ tab) to the bottom of the pod**
 
 [[images/tutorial_step3.png]]
 
