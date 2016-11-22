@@ -1,5 +1,17 @@
 **NOTE:** Only versions from v1.9 onwards are available for download from this repository, as this was when the project was migrated to GitHub.
 
+### v3.2.2 - 22 November 2016
+
+Changes / Fixes:
+ - Tweaked heat shield aerodynamics parameters so that pod stays retrograde during atmospheric reentry
+ - Moved heat shield to Thermal category and Advanced Landing tech tree node
+     - This brings it in line with the stock heat shields
+ - Added USI Life Support compatibility
+     - Eight days' worth of Supplies and Mulch storage for the standard crew of three Kerbals
+     - Storage is applied directly to stock Mk1-2 Pod
+
+***
+
 ### v3.2.1 - 20 November 2016
 
 WARNING: This is a craft and save-breaking update; it is recommended you abort / recover existing SDHI craft before installing this update
