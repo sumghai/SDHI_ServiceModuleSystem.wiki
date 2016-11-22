@@ -24,5 +24,8 @@ If installed, the SDHI Heat Shield will protect the Mk1-2 Pod from the heat and 
 * **TAC Life Support (TaranisElsu / danfarnsy / JPLRepo)** - _[Info](http://forum.kerbalspaceprogram.com/index.php?/topic/146465-121-tac-life-support-v0126-release-3rd-november-2016/) / [Download](https://github.com/KSP-RO/TacLifeSupport/releases)_<br>
 If installed, will add a total of Kerbin eight day's worth of life support provisions to the Mk1-2 Pod and Service Module, plus Carbon Extractors and Water Filters
 
+* **USI Life Support (RoverDude)** - _[Info](http://forum.kerbalspaceprogram.com/index.php?/topic/105202-12-usi-life-support-050/) / [Download](https://github.com/BobPalmer/USI-LS/releases)_<br>
+If installed, will add a total of Kerbin eight day's worth of life support provisions to the Mk1-2 Pod
+
 * **Ship Manifest** - _[Info](http://forum.kerbalspaceprogram.com/threads/62270-0-23-5-Ship-Manifest-%28Crew-Science-Resources%29-v0-23-5-3-2-2-2-May-14) / [Download](https://github.com/PapaJoesSoup/ShipManifest/releases)_ and **Connected Living Spaces API (Papa_Joe)** - _[Info](http://forum.kerbalspaceprogram.com/index.php?/topic/109972-113-connected-living-space-v1230-25-aug-2016-customize-your-cls-parts/) / [Download](https://github.com/codepoetpbowden/ConnectedLivingSpace/releases/)_<br>
 If installed, crew transfer will be realistically limited to through the parachute-equipped docking ports
