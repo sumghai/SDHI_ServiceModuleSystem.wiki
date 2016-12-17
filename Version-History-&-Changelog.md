@@ -1,5 +1,24 @@
 **NOTE:** Only versions from v1.9 onwards are available for download from this repository, as this was when the project was migrated to GitHub.
 
+### v3.2.3 - 18 December 2016
+
+WARNING: This is a craft and save-breaking update; it is recommended you abort / recover existing SDHI craft before installing this update
+
+Changes / Fixes:
+ - Compatibility Patch for KSP 1.2.2
+ - Fixed USI Life Support MM patch to use NEEDS instead of FOR
+ - Added PEBKAC Industries: Launch Escape System compatibility
+     - This automates Launch Escape System (LES) and Pod Boost Protective Cover deployment/jettison
+	 - Boost Protective Cover will automatically jettison when pod is pointed retrograde
+ - Changed LES engines to use ModuleEnginesFX in order for compatibility with PEBKAC support
+     - Added custom exhaust plume and smoke effects to LES main engines 
+	 
+Bugs/Known Issues
+ - PEBKAC support does not make use of LES pitch control motor RCS thrusters to actively point pod retrograde during abort
+     - Kurld is working on adding this feature to the plugin in a future update
+
+***
+
 ### v3.2.2 - 22 November 2016
 
 Changes / Fixes:
