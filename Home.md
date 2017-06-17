@@ -26,4 +26,4 @@ The information provided here includes a [[how-to guide|How-to-assemble-&-config
 
 * **Download Locations**
   * [GitHub releases](https://github.com/sumghai/SDHI_ServiceModuleSystem/releases)
-  * [CurseForge (Official KSP add-on repository)](http://kerbal.curseforge.com/ksp-mods/220240-sum-dum-heavy-industries-service-module-system-v1)
+  * [CurseForge (Official KSP add-on repository)](https://kerbal.curseforge.com/projects/sdhi-service-module-system)
