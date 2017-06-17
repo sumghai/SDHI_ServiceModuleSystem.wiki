@@ -1,5 +1,24 @@
 **NOTE:** Only versions from v1.9 onwards are available for download from this repository, as this was when the project was migrated to GitHub.
 
+### v3.2.4 - 18 June 2017
+
+Changes / Fixes:
+ - Compatibility Patch for KSP 1.3
+ - Updated various MM patches to use FOR instead of FINAL
+ - Added MM patch to hide parachute-equipped IACBM docking port from VAB/SPH editor parts list if FusTek Station Parts is not installed
+     - Existing vessels that use the part are not affected
+     - FusTek Station Parts development builds also now include a special MM patch with a FOR keyword to automatically re-enable the SDHI IACBM
+ - (Pseudo-)Compatibility Patch for Ven's Stock Parts Revamp
+     - If Ven's Stock Parts Revamp is installed, the parachute-equipped SDHI Clamp-o-Tron docking port will revert to using the stock Clamp-o-Tron model rather than the revamped model
+ - Removed Ship Manifest plugin from list of Supported Third-Party Addons
+     - Ship Manifest is still compatible with SDHI SMS, but is not neccessary for Connected Living Spaces-restricted crew transfers
+	 
+Bugs/Known Issues
+ - PEBKAC support does not make use of LES pitch control motor RCS thrusters to actively point pod retrograde during abort
+     - Kurld is working on adding this feature to the plugin in a future update
+
+***
+
 ### v3.2.3 - 18 December 2016
 
 WARNING: This is a craft and save-breaking update; it is recommended you abort / recover existing SDHI craft before installing this update
