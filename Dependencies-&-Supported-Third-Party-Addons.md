@@ -7,10 +7,10 @@ These add-ons are mandatory - without them, many parts will not work properly.
 * **AnimatedDecouplers (Starwaster)** - _[Info](https://github.com/Starwaster/AnimatedDecouplers) / [Download](https://github.com/Starwaster/AnimatedDecouplers/releases/)_<br>
 Required for the Service Module and Avionics Ring umbilicals that animate when the Command Pod is decoupled
 
-* **ModuleManager (sarbian)** - _[Info & Download](http://forum.kerbalspaceprogram.com/threads/55219-Module-Manager-2-2-0-%28July-18%29)_<br>
+* **ModuleManager (sarbian)** - _[Info & Download](https://forum.kerbalspaceprogram.com/index.php?/topic/50533-141-module-manager-306-marsh-14th-2018-its-dangerous-to-go-alone-take-those-cats-with-you/&)_<br>
 Required for applying patches that modify stock parts to make them work with the Service Module pack
 
-* **Wenkel Corporation RealChute Parachute Systems (stupid_chris)** - _[Info](http://forum.kerbalspaceprogram.com/threads/57988-0-24-x-RealChute-Parachute-Systems-Fixed-Seriously-v1-2-2-2-22-07-142) / [Download](https://github.com/StupidChris/RealChute/releases)_<br>
+* **Wenkel Corporation RealChute Parachute Systems (stupid_chris)** - _[Info](https://forum.kerbalspaceprogram.com/index.php?/topic/52931-141-realchute-parachute-systems-v146-200318/&) / [Download](https://github.com/StupidChris/RealChute/releases)_<br>
 Required for the docking ports to properly deploy the sequenced drogue-mains parachute system
 
 
@@ -18,7 +18,7 @@ Required for the docking ports to properly deploy the sequenced drogue-mains par
 
 These add-ons are highly recommended but otherwise optional - if they are installed along with this parts pack, certain additional features may become available.
 
-* **Deadly Reentry Continued (Starwaster)** - _[Info](http://forum.kerbalspaceprogram.com/threads/54954-0-23-5-Deadly-Reentry-Continued-v4-7-5-5-14) / [Download](https://github.com/Starwaster/DeadlyReentry/releases)_<br>
+* **Deadly Reentry Continued (Starwaster)** - _[Info](https://forum.kerbalspaceprogram.com/index.php?/topic/50296-131-deadly-reentry-v762-nov-16-2017-the-ariel-edition/&) / [Download](https://github.com/Starwaster/DeadlyReentry/releases)_<br>
 If installed, the SDHI Heat Shield will protect the Mk1-2 Pod from the heat and stresses of atmospheric reentry; most other Service Module components will also consistently be burned up when deorbited
 
 * **TAC Life Support (TaranisElsu / danfarnsy / JPLRepo)** - _[Info](http://forum.kerbalspaceprogram.com/index.php?/topic/146465-121-tac-life-support-v0126-release-3rd-november-2016/) / [Download](https://github.com/KSP-RO/TacLifeSupport/releases)_<br>
