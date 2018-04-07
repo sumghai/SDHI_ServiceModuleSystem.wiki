@@ -6,18 +6,20 @@ This is the official wiki for the Sum Dum Heavy Industries (SDHI) Service Module
 
 ### On This Wiki
 
-* [[Dependencies & Supported Third Party Addons|Dependencies-&-Supported-Third-Party-Addons]]
-* [[Version History & Changelog|Version-History-&-Changelog]]
-* [[How to assemble & configure a complete SDHI CSM stack|How-to-assemble-&-configure-a-complete-SDHI-CSM-stack]]
+
+
+* [Dependencies & Supported Third Party Addons](https://github.com/sumghai/SDHI_ServiceModuleSystem/wiki/Dependencies-&-Supported-Third-Party-Addons)
+* [Version History & Changelog](https://github.com/sumghai/SDHI_ServiceModuleSystem/wiki/Version-History-&-Changelog)
+* [How to assemble & configure a complete SDHI CSM stack](https://github.com/sumghai/SDHI_ServiceModuleSystem/wiki/How-to-assemble-&-configure-a-complete-SDHI-CSM-stack)
 * [Additional Links & Resources](#additional-links--resources)
 
-The information provided here includes a [[how-to guide|How-to-assemble-&-configure-a-complete-SDHI-CSM-stack]] for assembling and configuring a Command-Service Module (CSM) stack using these parts, [[a list of dependencies required and third-party add-ons|Dependencies-&-Supported-Third-Party-Addons]] supported by this pack, as well as [links to additional resources](#additional-links--resources).
+The information provided here includes a [how-to guide](https://github.com/sumghai/SDHI_ServiceModuleSystem/wiki/How-to-assemble-&-configure-a-complete-SDHI-CSM-stack) for assembling and configuring a Command-Service Module (CSM) stack using these parts, [a list of dependencies required and third-party add-ons](https://github.com/sumghai/SDHI_ServiceModuleSystem/wiki/Dependencies-&-Supported-Third-Party-Addons) supported by this pack, as well as [links to additional resources](#additional-links--resources).
 
 ### Additional Links & Resources
 
 * **Official Kerbal Space Program forum**
-  * [Releases / Announcements thread](http://forum.kerbalspaceprogram.com/threads/52362-0-21-Sum-Dum-Heavy-Industries-Service-Module-System-%28V1-0%29)
-  * [Ongoing Development thread](http://forum.kerbalspaceprogram.com/threads/48357-WIP-Sum-Dum-Heavy-Industries-Service-Module-System-%28Stockalike%29)
+  * [Releases / Announcements thread](https://forum.kerbalspaceprogram.com/index.php?/topic/48073-13-sdhi-service-module-system-v324-18-june-2017/)
+  * [Development thread](https://forum.kerbalspaceprogram.com/index.php?/topic/44560-wip-sum-dum-heavy-industries-service-module-system-stockalike/)
 
 * **GitHub**
   * [Official project repo (sneak preview of upcoming updates)](https://github.com/sumghai/SDHI_ServiceModuleSystem)
