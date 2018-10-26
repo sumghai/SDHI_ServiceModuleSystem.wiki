@@ -5,13 +5,13 @@ The SDHI Service Module System parts pack derives some of its functionality from
 These add-ons are mandatory - without them, many parts will not work properly.
 
 * **[AnimatedDecouplers](https://github.com/Starwaster/AnimatedDecouplers/releases/)**<br>
-Required for the Service Module and Avionics Ring umbilicals that animate when the Command Pod is decoupled
+Required for the Crew Module Adapter umbilicals that animate when the Command Pod is decoupled
 
 * **[ModuleManager](https://forum.kerbalspaceprogram.com/index.php?/topic/50533-141-module-manager-306-marsh-14th-2018-its-dangerous-to-go-alone-take-those-cats-with-you/)**<br>
 Required for applying patches that modify stock parts to make them work with the Service Module pack
 
 * **[RealChute Parachute Systems](https://forum.kerbalspaceprogram.com/index.php?/topic/50533-141-module-manager-306-marsh-14th-2018-its-dangerous-to-go-alone-take-those-cats-with-you/)**<br>
-Required for the docking ports to properly deploy the sequenced drogue-mains parachute system
+Required for the docking port to properly deploy the sequenced drogue-mains parachute system
 
 
 ### Supported Third Party Add-ons
@@ -25,16 +25,16 @@ Makes the parachute-equipped Clamp-O-Tron docking port passable
 Makes the SDHI Heat Shield compatible with DRE's heat damage system, as well as ensuring other Service Module parts burn up reliably during reentry
 
 * **[MechJeb](https://forum.kerbalspaceprogram.com/index.php?/topic/154834-15x-anatid-robotics-mumech-mechjeb-autopilot-281-16-october-2018/)**<br>
-Adds full autopilot capabilities to both the Service Module and Avionics Ring
+Adds full autopilot capabilities to the Crew Module Adapter
 
 * **[PEBKAC Industries: Launch Escape System](https://forum.kerbalspaceprogram.com/index.php?/topic/176158-14x-pebkac-industries-launch-escape-system/)**<br>
-Automates SDHI LES and Pod Boost Protective Cover deployment/jettison
+Automates SDHI LAS and Pod Boost Protection Cover deployment/jettison
 
 * **[RemoteTech](https://forum.kerbalspaceprogram.com/index.php?/topic/139167-144-remotetech-v1812-2018-07-17/)**<br>
-Adds communications requirement and remote control capabilities to both the Service Module and Avionics Ring
+Adds communications requirement and remote control capabilities to both the Service Module and Crew Module Adapter
 
 * **[TAC Life Support](https://forum.kerbalspaceprogram.com/index.php?/topic/146465-141-tac-life-support-v0139-release-17th-march-2018/)**<br>
-Adds eight days' worth of life support provisions and converters across both the Mk1-2 Pod and the Service Module
+Adds eight days' worth of life support provisions and converters across both the Mk1-3 Pod and the Service Module
 
 * **[USI Life Support](https://forum.kerbalspaceprogram.com/index.php?/topic/105202-13-usi-life-support-050/)**<br>
-Adds eight days' worth of life support provisions and converters to the Mk1-2 Pod
+Adds eight days' worth of life support provisions and converters to the Mk1-3 Pod
