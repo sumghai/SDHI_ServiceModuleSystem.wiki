@@ -1,12 +1,10 @@
 ## Welcome to the SDHI Service Module System wiki!
 
-[[images/splash.png]]
+[[images/brochure_splash.png]]
 
-This is the official wiki for the Sum Dum Heavy Industries (SDHI) Service Module System, a parts pack for Kerbal Space Program that consists of a Service Module and accessories designed specifically for use with the stock Mk1-2 Command Pod, vaguely resembling NASA’s Orion MPCV.
+This is the official wiki for the Sum Dum Heavy Industries (SDHI) Service Module System, a parts pack for Kerbal Space Program that consists of a stockalike Service Module and accessories inspired by NASA’s Orion MPCV, and designed specifically for use with the stock Mk1-3 Command Pod.
 
 ### On This Wiki
-
-
 
 * [Dependencies & Supported Third Party Addons](https://github.com/sumghai/SDHI_ServiceModuleSystem/wiki/Dependencies-&-Supported-Third-Party-Addons)
 * [Version History & Changelog](https://github.com/sumghai/SDHI_ServiceModuleSystem/wiki/Version-History-&-Changelog)
