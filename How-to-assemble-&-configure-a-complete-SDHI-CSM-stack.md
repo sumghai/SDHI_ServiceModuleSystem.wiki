@@ -1,4 +1,4 @@
-The following guide demonstrates how to assemble and configure a complete Command-Service Module (CSM) stack using the parts included in the SDHI Service Module Systems pack.
+The following guide demonstrates how to assemble and configure a complete Command & Service Module (CSM) stack using the parts included in the SDHI Service Module Systems pack.
 
 ### Before you begin
 
@@ -6,15 +6,15 @@ Ensure that you have installed the latest version(s) of [all the required depend
 
 ### Step-by-step instructions
 
-**1) Place a _Mk 1-2 Command Pod_ (from the _Pods_ tab) into the assembly area**
+**1) Place a _Mk 1-3 Command Pod_ (from the _Pods_ tab) into the assembly area**
 
 [[images/tutorial_step1.png]]
 
 ***
 
-**2) Right-click on the _Mk 1-2 Command Pod_ and click _Install Umbilical Port_**
+**2) Right-click on the _Mk 1-3 Command Pod_ and click _Install Umbilical Port_**
 
-The umbilical port is a static model with no actual functionality, but provide a visually-plausible justification for the flow of resources between the pod and the Service Module. This port can be toggled off if you are building a vessel that does not use the Service Module system.
+This is a cosmetic feature that provides a plausible justification for where the umbilical arm of the Crew Module Adapter would visually provide life support liquids and gases to the command pod.
 
 [[images/tutorial_step2.png]]
 
@@ -26,37 +26,35 @@ The umbilical port is a static model with no actual functionality, but provide a
 
 ***
 
-**4) Add either the _Clamp-O-Tron Docking Port - Parachute version_ or the _IACBM 1.25m - Parachute version_ (from the _Parachute_ tab) to the bottom of the pod**
+**4) Add either the _SDHI Clamp-O-Tron Docking Port with Parachute_ (from the _Parachute_ tab) to the top of the pod**
 
-Your choice of docking port depends on what sort of vessels you plan to dock with - the Clamp-O-Tron version is compatible with the classic Clamp-O-Tron docking port from the stock KSP game, while the IACBM used for FusTek Station Parts.
-
-For the purposes of this guide, we're using the Clamp-O-Tron version. Make sure its staging icon (the parachute symbol) is in Stage 0.
+Make sure its staging icon (the parachute symbol) is in Stage 0.
 
 [[images/tutorial_step4.png]]
 
 ***
 
-**5) Add the _SDHI 2.5m Service Module_ (from the _Fuel Tanks_ tab) to the bottom of the stack**
+**5) Add the _SDHI Crew Module Adapter_ (from the _Coupling_ tab) to the bottom of the stack**
 
-Note: If you have MechJeb installed, the Service Module may show up in the staging list as a vertical decoupler - you can safely ignore it as the Service Module decoupler already has its staging functionality disabled. (Alternatively, you can move it to an extra stage between the Command Pod and the engine in the next step)
+Note: If you have MechJeb installed, the Crew Module Adapter may show up in the staging list as a vertical decoupler - you can safely ignore it as this decoupler already has its staging functionality disabled. (Alternatively, you can move it to an extra stage between the Command Pod and the Service Module in the next step)
 
 [[images/tutorial_step5.png]]
 
 ***
 
-**6) Add the _LV-909 Liquid Fuel Engine_ (from the _Engines_ tab) to the bottom of the stack**
+**6) Add the _SDHI Service Module_ (from the _Engines_ tab) to the bottom of the stack**
 
-By default, stock engines come with fairings that automatically appear when a decoupler or other part is directly stacked beneath it. But since we will be encapsulating the Service Module within its own fairing system, right-click on the engine and disable the shroud.
-
-Make sure that its staging icon (the liquid rocket engine symbol) is in Stage 1.
+The Service Module is essentially a fuel tank combined with an engine, so make sure its staging icon (the liquid engine symbol) is in Stage 1.
 
 [[images/tutorial_step6.png]]
 
 ***
 
-**7) Add the _SDHI 2.5m Service Module Adapter_ (from the _Aerodynamics_ tab) to the bottom of the stack**
+**7) Add the SDHI Spacecraft Adapter (from the _Coupling_ tab) to the bottom of the stack**
 
-Make sure that its staging icon (the horizontal decoupler symbol) is in Stage 2.
+The adapter is hollow to accomodate the Service Module's engine.
+
+Make sure its staging icon (the vertical decoupler symbol) is in Stage 2.
 
 [[images/tutorial_step7.png]]
 
@@ -72,17 +70,17 @@ Here we're using stock parts; feel free to choose accessories from stock or thir
 
 ***
 
-**9) In Action Group editing mode, assign all your solar panels, antennae and any other items you want to deploy in orbit to _Custom02_**
+**9) In Action Group editing mode, assign all your solar panels, antennae and any other items you want to deploy in orbit to _Custom01_**
 
-When the Alpha2 key (2 in Windows) is pressed in-flight, this will automatically deploy all of your accessories simultaneously, instead of having to extend/retract them one-by-one.
+When the Alpha1 key (1 in Windows) is pressed in-flight, this will automatically deploy all of your accessories simultaneously, instead of having to extend/retract them one-by-one.
 
 [[images/tutorial_step9.png]]
 
 ***
 
-**10) In Action Group editing mode, assign the Service Module's _Decouple_ action to _Custom03_**
+**10) In Action Group editing mode, assign the Crew Module Adapter's _Decouple_ action to _Custom02_**
 
-When the Alpha3 key (3 in Windows) is pressed in-flight, this will decouple the command pod from the Service Module. This should be reserved for normal / end-of-mission decoupling, as we will be handling abort scenarios separately.
+When the Alpha2 key (2 in Windows) is pressed in-flight, this will decouple the command pod from the rest of the CSM stack. This should be reserved for normal / end-of-mission decoupling, as we will be handling abort scenarios separately.
 
 This decoupler was deliberately designed not to be staged, to prevent accidentally leaving a command pod in orbit without a means to deorbit it and bring the crew home safely.
 
@@ -90,15 +88,15 @@ This decoupler was deliberately designed not to be staged, to prevent accidental
 
 ***
 
-**11) In Action Group editing mode, assign the parachute-equipped docking port's _Arm parachute_ action to _Custom04_**
+**11) In Action Group editing mode, assign the _SDHI Clamp-O-Tron Docking Port with Parachute_'s _Arm parachute_ action to _Custom03_**
 
-When the Alpha4 key (4 in Windows) is pressed in-flight, this will arm the drogue-mains parachute deployment sequence to automatically activate at an altitude of 12.5km.
+When the Alpha3 key (3 in Windows) is pressed in-flight, this will arm the drogue-mains parachute deployment sequence to automatically activate at an altitude of 12.5km.
 
 [[images/tutorial_step11.png]]
 
 ***
 
-**12) Add the _SDHI 2.5m Service Module Fairings_ (from the _Aerodynamic_ tab) to the floating "helper" attach nodes on the Service Module**
+**12) Add the _SDHI Service Module Fairing Panel_ (from the _Aerodynamics_ tab) to the attach nodes on the Service Module**
 
 Make sure that their staging icons (the vertical decoupler symbols) are in Stage 3, as the fairings need to be jettisoned before the CSM stack separates from the rest of your lifter rocket.
 
@@ -108,9 +106,9 @@ TIP: To place the fairings on all three sides simultaneously, set your _Symmetry
 
 ***
 
-**13) Add the _SDHI Mk1-2 Pod Boost Protective Cover_ (from the _Aerodynamic_ tab) to the stack node on top of the docking port**
+**13) Add the _SDHI Mk1-3 Pod Boost Protection Cover_ (from the _Aerodynamics_ tab) to the stack node on top of the docking port**
 
-The slot cutout in the BPC should be aligned with the umbilical on the Service Module.
+The slot cutout in the BPC should be aligned with the umbilical on the Crew Module Adapter.
 
 Make sure that its staging icon (the horizontal decoupler symbol) is in Stage 4, as during normal flight, the BPC needs to be jettisoned before the side fairings.
 
@@ -118,9 +116,7 @@ Make sure that its staging icon (the horizontal decoupler symbol) is in Stage 4,
 
 ***
 
-**14) Add the _SDHI Launch Escape System_ (from the _Utility_ tab), then disable its RCS thrusters via the right-click context menu**
-
-We will be reactivating the LES's steering motor RCS thrusters via the Abort action group later, so don't panic.
+**14) Add the _SDHI Launch Abort System_ (from the _Utility_ tab) to the top of the stack**
 
 Make sure that its staging icon (the solid booster rocket symbols) are in Stage 4, as during normal flight, the abort system will be jettisoned along with the BPC.
 
@@ -128,42 +124,40 @@ Make sure that its staging icon (the solid booster rocket symbols) are in Stage 
 
 ***
 
-**15) In Action Group editing mode, assign the Boost Protective Cover's _Decouple_ and _Activate Engine_ actions to Custom10**
+**15) Right-click on the _SDHI Launch Abort System_ and toggle _RCS_ to _Disabled_**
 
-When the Alpha0 key (0 in Windows) is pressed in-flight, the BPC will be jettisoned from the CSM stack.
-
-A couple of things to note:
-
-* It may seem redundant to manually assign an action to jettison the BPC, when it is already going to be staged during normal flight. However, after triggering an emergency abort sequence, it is preferable to be able to discard the BPC with one keypress rather than spamming the spacebar to trigger it via staging.
-* By itself, the decoupler on the BPC does not provide sufficient force to push itself away from the Command Pod (stronger decouplers would have destroyed the parachute-equipped docking ports). Hence, a number of miniature solid rocket boosters have been added to the BPC to gently push the cover away from the pod.
+We will be reactivating the LAS's steering motor RCS thrusters via the Abort action group later, so don't panic.
 
 [[images/tutorial_step15.png]]
 
 ***
 
-**16) In Action Group editing mode, assign the Launch Escape System's _Activate Engine_ and _Toggle RCS Thrust_ actions, as well as the Service Module's _Decouple_ action, to Abort**
+**16) In Action Group editing mode, assign the Boost Protection Cover's _Decouple_ action, as well as the Launch Abort System's _Switch Mode_ and _Activate Engine_ actions, to Custom10**
 
-When the Abort key (Backspace in Windows) is pressed in-flight, the Command Pod will be severed from the Service Module and be pulled away by the Launch Escape System. At the same time, the steering motor RCS thrusters on the LES will get reactivated, allowing the Pod to be steered in mid-air during abort.
+When the Alpha0 key (0 in Windows) is pressed in-flight, the BPC will separate from the CSM stack and be pulled away by the LAS Jettison Motors.
 
 [[images/tutorial_step16.png]]
 
 ***
 
-**17) Build the rest of your lifter rocket**
+**17) In Action Group editing mode, assign the Launch Abort System's 
+_Switch Mode_, _Activate Engine_ and _Toggle RCS Thrust_ actions, as well as the Crew Module Adapter's _Decouple_ action, to Abort**
 
-TIP: Have your second stage main engine in the same stage as the Boost Protective Cover and the Launch Escape System, so that during normal flight the latter items will be discarded when the second stage engines are first fired.
+When the Abort key (Backspace in Windows) is pressed in-flight, the Command Pod will be severed from the rest of the CSM stack and be pulled away by the LAS Abort Motors. At the same time, the steering motor RCS thrusters on the LES will get reactivated, allowing the Pod to be steered in mid-air during abort.
 
 [[images/tutorial_step17.png]]
 
-### Action Groups Summary
-* **Custom02**: Deploy solar panels / antennae
-* **Custom03**: Command Pod / Service Module decoupling (normal, end-of-mission)
-* **Custom04**: Arm drogue-mains parachutes
-* **Custom10**: Boost Protective Cover jettison (post-abort)
-* **Abort**: Activate Launch Escape System, LES steering thrusters, Command Pod / Service Module decoupling (emergency)
+***
 
-### Tips
-* If you have access to the Info Popup feature from the Firespitter plugin (e.g. Firespitter's _**FS3I Info popup**_, B9 Aerospace's _**Info Drive**_), you can add such a part to your vessel and use it to document the aforementioned Action Group settings, as an in-flight manual of sorts.
-* If you wish to use the SDHI Heat Shield but do not need a fully-fledged Service Module, or are building your own propulsion trunk out of stock parts, you can use the **_SDHI 2.5m Avionics Ring_** (from the _Structural_ tab) instead.
-* If you are using a launch clamp as a crew access walkway connected to the Boost Protective Cover on the Command Pod (e.g. _**FASA Launch Tower**_) , assign the clamp to the Abort action group, so that in case of an pad abort, the pod can fly clear of the launch pad.
-* The flag icon on the Boost Protective Cover can be toggled on or off via the **_ToggleFlag_** option in the right-click context menu.
+**18) Build the rest of your lifter rocket**
+
+TIP: Have your second stage main engine in the same stage as the Boost Protection Cover and the Launch Abort System, so that during normal flight the latter items will be discarded when the second stage engines are first fired.
+
+[[images/tutorial_step18.png]]
+
+### Action Groups Summary
+* **Custom01**: Deploy solar panels / antennae
+* **Custom02**: Crew Module Adapter decoupler (normal, end-of-mission)
+* **Custom03**: Arm drogue-mains parachutes
+* **Custom10**: Boost Protection Cover jettison, LAS Jettison Motor
+* **Abort**: LAS Abort Motor, LAS RCS thruster enable, Crew Module Adapter decoupler (abort)
