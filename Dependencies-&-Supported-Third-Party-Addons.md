@@ -24,7 +24,7 @@ Makes the parachute-equipped Clamp-O-Tron docking port passable
 * **[Deadly Reentry](https://forum.kerbalspaceprogram.com/index.php?/topic/50296-131-deadly-reentry-v762-nov-16-2017-the-ariel-edition/)**<br>
 Makes the SDHI Heat Shield compatible with DRE's heat damage system, as well as ensuring other Service Module parts burn up reliably during reentry
 
-* **[MechJeb](https://forum.kerbalspaceprogram.com/index.php?/topic/154834-14x-anatid-robotics-mumech-mechjeb-autopilot-274-23-september-2018/&)**<br>
+* **[MechJeb](https://forum.kerbalspaceprogram.com/index.php?/topic/52931-15x-realchute-parachute-systems-v1471-161018/)**<br>
 Adds full autopilot capabilities to both the Service Module and Avionics Ring
 
 * **[PEBKAC Industries: Launch Escape System](https://forum.kerbalspaceprogram.com/index.php?/topic/176158-14x-pebkac-industries-launch-escape-system/)**<br>
